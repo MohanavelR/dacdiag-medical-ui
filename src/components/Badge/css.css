@@ -1,0 +1,351 @@
+/* ========================================
+   Custom Badge Override Styles
+   ======================================== */
+
+.ui-badge {}
+.ui-badge-success {}
+.ui-badge-processing {}
+.ui-badge-default {}
+.ui-badge-error {}
+.ui-badge-warning {}
+.ui-badge-small {}
+
+/* ========================================
+   Ant Design Badge Component Overrides
+   All available Ant Design Badge classes
+   ======================================== */
+
+/* Base Badge Container */
+.ant-badge {}
+
+/* Badge Count (number display) */
+.ant-badge-count {}
+
+/* Badge Dot (small dot indicator) */
+.ant-badge-dot {}
+
+/* Badge with Multiple Words/Digits */
+.ant-badge-multiple-words {}
+
+/* Badge without Wrapper (standalone) */
+.ant-badge-not-a-wrapper {}
+
+/* Badge with Zero Count */
+.ant-badge-count-sm {}
+
+/* ========================================
+   Badge Status Styles
+   ======================================== */
+
+/* Status Badge Container */
+.ant-badge-status {}
+
+/* Status Dot */
+.ant-badge-status-dot {}
+
+/* Status Text */
+.ant-badge-status-text {}
+
+/* Status Types */
+.ant-badge-status-success {}
+.ant-badge-status-processing {}
+.ant-badge-status-default {}
+.ant-badge-status-error {}
+.ant-badge-status-warning {}
+
+/* Status Dot Variants */
+.ant-badge-status-success .ant-badge-status-dot {}
+.ant-badge-status-processing .ant-badge-status-dot {}
+.ant-badge-status-default .ant-badge-status-dot {}
+.ant-badge-status-error .ant-badge-status-dot {}
+.ant-badge-status-warning .ant-badge-status-dot {}
+
+/* Processing Animation */
+.ant-badge-status-processing .ant-badge-status-dot::after {}
+
+/* ========================================
+   Badge Ribbon Styles
+   ======================================== */
+
+/* Ribbon Container */
+.ant-ribbon {}
+
+/* Ribbon Wrapper */
+.ant-ribbon-wrapper {}
+
+/* Ribbon Text */
+.ant-ribbon-text {}
+
+/* Ribbon Corner */
+.ant-ribbon-corner {}
+
+/* Ribbon Placement */
+.ant-ribbon-placement-start {}
+.ant-ribbon-placement-end {}
+
+/* Ribbon Colors */
+.ant-ribbon-color-pink {}
+.ant-ribbon-color-red {}
+.ant-ribbon-color-yellow {}
+.ant-ribbon-color-orange {}
+.ant-ribbon-color-cyan {}
+.ant-ribbon-color-green {}
+.ant-ribbon-color-blue {}
+.ant-ribbon-color-purple {}
+.ant-ribbon-color-geekblue {}
+.ant-ribbon-color-magenta {}
+.ant-ribbon-color-volcano {}
+.ant-ribbon-color-gold {}
+.ant-ribbon-color-lime {}
+
+/* ========================================
+   Badge Position & Offset
+   ======================================== */
+
+/* Badge Positioned on Wrapper */
+.ant-badge-count-wrapper {}
+
+/* Badge with Custom Offset */
+.ant-badge-offset {}
+
+/* ========================================
+   Badge Sizes
+   ======================================== */
+
+/* Default Size Badge */
+.ant-badge-count {}
+
+/* Small Size Badge */
+.ant-badge-count-sm {}
+
+/* ========================================
+   Badge Interactive States
+   ======================================== */
+
+/* Hoverable Badge (when clickable) */
+.ant-badge:hover {}
+.ant-badge:hover .ant-badge-count {}
+
+/* Focus State */
+.ant-badge:focus {}
+.ant-badge:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Active State */
+.ant-badge:active {}
+
+/* ========================================
+   Badge with Specific Counts
+   ======================================== */
+
+/* Badge showing zero */
+.ant-badge-count-zero {}
+
+/* Badge with overflow count (99+) */
+.ant-badge-count-overflow {}
+
+/* ========================================
+   Badge Number Animations
+   ======================================== */
+
+/* Zoom Animation for Count Changes */
+.ant-badge-zoom-enter {}
+.ant-badge-zoom-enter-active {}
+.ant-badge-zoom-leave {}
+.ant-badge-zoom-leave-active {}
+
+/* ========================================
+   Badge with Avatar
+   ======================================== */
+
+/* Badge wrapping Avatar */
+.ant-badge .ant-avatar {}
+
+/* ========================================
+   Badge with Icon
+   ======================================== */
+
+/* Badge wrapping Icon */
+.ant-badge .anticon {}
+
+/* Badge Count with Icon */
+.ant-badge-count .anticon {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-badge-rtl {}
+.ant-badge-rtl .ant-badge-count {}
+.ant-badge-rtl .ant-badge-dot {}
+.ant-badge-rtl.ant-badge-status {}
+.ant-badge-rtl.ant-badge-status .ant-badge-status-text {}
+
+.ant-ribbon-rtl {}
+.ant-ribbon-rtl.ant-ribbon-placement-start {}
+.ant-ribbon-rtl.ant-ribbon-placement-end {}
+
+/* ========================================
+   Badge in Different Contexts
+   ======================================== */
+
+/* Badge in Button */
+.ant-btn .ant-badge {}
+
+/* Badge in Menu */
+.ant-menu-item .ant-badge {}
+
+/* Badge in Tabs */
+.ant-tabs-tab .ant-badge {}
+
+/* Badge in Card */
+.ant-card .ant-badge {}
+
+/* Badge in List */
+.ant-list-item .ant-badge {}
+
+/* Badge in Dropdown */
+.ant-dropdown-menu .ant-badge {}
+
+/* ========================================
+   Badge Custom Colors
+   ======================================== */
+
+/* Custom Hex/RGB Color Badges */
+.ant-badge-count[style*="background"] {}
+
+/* Custom Status Dot Colors */
+.ant-badge-status-dot[style*="background"] {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-badge {}
+  .ant-badge-count {}
+  .ant-badge-dot {}
+  .ant-badge-status {}
+  .ant-ribbon {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-badge {}
+  .ant-badge-count {}
+  .ant-ribbon-text {}
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-badge {}
+.dark .ant-badge-count {}
+.dark .ant-badge-dot {}
+.dark .ant-badge-status-text {}
+.dark .ant-ribbon {}
+.dark .ant-ribbon-text {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-badge {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .ant-badge-count {
+    background: #ff4d4f !important;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-badge-count,
+  .ant-badge-dot,
+  .ant-badge-zoom-enter,
+  .ant-badge-zoom-enter-active,
+  .ant-badge-zoom-leave,
+  .ant-badge-zoom-leave-active,
+  .ant-badge-status-processing .ant-badge-status-dot::after {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-badge-count {
+    border: 2px solid currentColor;
+  }
+  .ant-badge-dot {
+    border: 2px solid currentColor;
+  }
+  .ant-badge-status-dot {
+    border: 2px solid currentColor;
+  }
+}
+
+/* Screen Reader Only Text */
+.ant-badge-count[aria-hidden="true"] + .sr-only,
+.ant-badge-dot[aria-hidden="true"] + .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Pulsing Badge Effect */
+.ant-badge-pulse .ant-badge-count {
+  animation: badgePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+/* Shaking Badge (for notifications) */
+.ant-badge-shake .ant-badge-count {
+  animation: badgeShake 0.5s ease-in-out;
+}
+
+@keyframes badgeShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Glowing Badge */
+.ant-badge-glow .ant-badge-count {
+  box-shadow: 0 0 10px currentColor;
+}
+
+/* Bordered Badge */
+.ant-badge-bordered .ant-badge-count {
+  border: 2px solid #fff;
+}

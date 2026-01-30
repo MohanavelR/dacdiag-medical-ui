@@ -1,0 +1,43 @@
+/* Tree Override Styles */
+.ui-tree {}
+.ui-tree-disabled {}
+.ui-tree-checkable {}
+.ui-tree-directory {}
+
+/* Ant Design Tree Overrides */
+.ant-tree {}
+.ant-tree-list {}
+.ant-tree-list-holder {}
+.ant-tree-list-holder-inner {}
+.ant-tree-treenode {}
+.ant-tree-treenode:hover {}
+.ant-tree-treenode-selected {}
+.ant-tree-treenode-disabled {}
+.ant-tree-node-content-wrapper {}
+.ant-tree-node-content-wrapper:hover {}
+.ant-tree-node-selected {}
+.ant-tree-title {}
+.ant-tree-switcher {}
+.ant-tree-switcher:hover {}
+.ant-tree-switcher-icon {}
+.ant-tree-switcher_open {}
+.ant-tree-switcher_close {}
+.ant-tree-switcher-leaf-line {}
+.ant-tree-indent {}
+.ant-tree-indent-unit {}
+.ant-tree-checkbox {}
+.ant-tree-checkbox-checked {}
+.ant-tree-checkbox-indeterminate {}
+.ant-tree-checkbox-disabled {}
+.ant-tree-iconEle {}
+.ant-tree-icon__customize {}
+.ant-tree-draggable-icon {}
+.ant-tree-drop-indicator {}
+.ant-tree-show-line {}
+.ant-tree-show-line .ant-tree-indent-unit {}
+
+/* Directory Tree */
+.ant-tree-directory {}
+.ant-tree-directory .ant-tree-treenode {}
+.ant-tree-directory .ant-tree-treenode-selected {}
+.ant-tree-directory .ant-tree-node-content-wrapper {}

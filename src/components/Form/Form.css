@@ -1,0 +1,32 @@
+/* Form Override Styles */
+.ui-form {}
+.ui-form-horizontal {}
+.ui-form-vertical {}
+.ui-form-inline {}
+.ui-form-disabled {}
+.ui-form-item {}
+.ui-form-item-hidden {}
+
+/* Ant Design Form Overrides */
+.ant-form {}
+.ant-form-horizontal {}
+.ant-form-vertical {}
+.ant-form-inline {}
+.ant-form-item {}
+.ant-form-item-label {}
+.ant-form-item-label > label {}
+.ant-form-item-label > label::after {}
+.ant-form-item-control {}
+.ant-form-item-control-input {}
+.ant-form-item-control-input-content {}
+.ant-form-item-explain {}
+.ant-form-item-explain-error {}
+.ant-form-item-explain-warning {}
+.ant-form-item-has-error {}
+.ant-form-item-has-error .ant-input {}
+.ant-form-item-has-error .ant-select-selector {}
+.ant-form-item-has-warning {}
+.ant-form-item-has-success {}
+.ant-form-item-has-feedback {}
+.ant-form-item-required {}
+.ant-form-item-required::before {}

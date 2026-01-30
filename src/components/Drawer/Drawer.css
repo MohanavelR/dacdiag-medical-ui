@@ -1,0 +1,33 @@
+/* Drawer Override Styles */
+.ui-drawer {}
+.ui-drawer-right {}
+.ui-drawer-left {}
+.ui-drawer-top {}
+.ui-drawer-bottom {}
+.ui-drawer-default {}
+.ui-drawer-large {}
+.ui-drawer-header {}
+.ui-drawer-body {}
+.ui-drawer-footer {}
+
+/* Ant Design Drawer Overrides */
+.ant-drawer {}
+.ant-drawer-mask {}
+.ant-drawer-content-wrapper {}
+.ant-drawer-content {}
+.ant-drawer-header {}
+.ant-drawer-header-title {}
+.ant-drawer-title {}
+.ant-drawer-close {}
+.ant-drawer-close:hover {}
+.ant-drawer-extra {}
+.ant-drawer-body {}
+.ant-drawer-footer {}
+.ant-drawer-left {}
+.ant-drawer-left .ant-drawer-content-wrapper {}
+.ant-drawer-right {}
+.ant-drawer-right .ant-drawer-content-wrapper {}
+.ant-drawer-top {}
+.ant-drawer-top .ant-drawer-content-wrapper {}
+.ant-drawer-bottom {}
+.ant-drawer-bottom .ant-drawer-content-wrapper {}

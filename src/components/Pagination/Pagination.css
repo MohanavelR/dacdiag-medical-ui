@@ -1,0 +1,31 @@
+/* Pagination Override Styles */
+.ui-pagination {}
+.ui-pagination-default {}
+.ui-pagination-small {}
+.ui-pagination-simple {}
+.ui-pagination-disabled {}
+
+/* Ant Design Pagination Overrides */
+.ant-pagination {}
+.ant-pagination-item {}
+.ant-pagination-item:hover {}
+.ant-pagination-item-active {}
+.ant-pagination-item-active:hover {}
+.ant-pagination-item a {}
+.ant-pagination-prev {}
+.ant-pagination-next {}
+.ant-pagination-prev:hover {}
+.ant-pagination-next:hover {}
+.ant-pagination-disabled {}
+.ant-pagination-disabled:hover {}
+.ant-pagination-jump-prev {}
+.ant-pagination-jump-next {}
+.ant-pagination-jump-prev:hover {}
+.ant-pagination-jump-next:hover {}
+.ant-pagination-options {}
+.ant-pagination-options-size-changer {}
+.ant-pagination-options-quick-jumper {}
+.ant-pagination-options-quick-jumper input {}
+.ant-pagination-simple {}
+.ant-pagination-simple .ant-pagination-simple-pager {}
+.ant-pagination-total-text {}

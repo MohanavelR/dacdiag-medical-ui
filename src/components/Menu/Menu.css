@@ -1,0 +1,53 @@
+/* Menu Override Styles */
+.ui-menu {}
+.ui-menu-vertical {}
+.ui-menu-horizontal {}
+.ui-menu-inline {}
+.ui-menu-light {}
+.ui-menu-dark {}
+.ui-menu-collapsed {}
+
+/* Ant Design Menu Overrides */
+.ant-menu {}
+.ant-menu-item {}
+.ant-menu-item:hover {}
+.ant-menu-item-active {}
+.ant-menu-item-selected {}
+.ant-menu-item-disabled {}
+.ant-menu-item a {}
+.ant-menu-item a:hover {}
+.ant-menu-item-icon {}
+.ant-menu-title-content {}
+.ant-menu-submenu {}
+.ant-menu-submenu-title {}
+.ant-menu-submenu-title:hover {}
+.ant-menu-submenu-arrow {}
+.ant-menu-submenu-open {}
+.ant-menu-submenu-active {}
+.ant-menu-submenu-selected {}
+.ant-menu-submenu-disabled {}
+.ant-menu-sub {}
+.ant-menu-item-group {}
+.ant-menu-item-group-title {}
+.ant-menu-item-group-list {}
+.ant-menu-item-divider {}
+
+/* Menu Modes */
+.ant-menu-horizontal {}
+.ant-menu-horizontal > .ant-menu-item {}
+.ant-menu-horizontal > .ant-menu-submenu {}
+.ant-menu-vertical {}
+.ant-menu-vertical > .ant-menu-item {}
+.ant-menu-inline {}
+.ant-menu-inline > .ant-menu-item {}
+.ant-menu-inline-collapsed {}
+.ant-menu-inline-collapsed > .ant-menu-item {}
+
+/* Menu Themes */
+.ant-menu-light {}
+.ant-menu-light .ant-menu-item {}
+.ant-menu-light .ant-menu-item-selected {}
+.ant-menu-dark {}
+.ant-menu-dark .ant-menu-item {}
+.ant-menu-dark .ant-menu-item-selected {}
+.ant-menu-dark .ant-menu-submenu-title {}

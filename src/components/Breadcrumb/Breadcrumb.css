@@ -1,0 +1,12 @@
+/* Breadcrumb Override Styles */
+.ui-breadcrumb {}
+
+/* Ant Design Breadcrumb Overrides */
+.ant-breadcrumb {}
+.ant-breadcrumb-link {}
+.ant-breadcrumb-link:hover {}
+.ant-breadcrumb-link a {}
+.ant-breadcrumb-link a:hover {}
+.ant-breadcrumb-separator {}
+.ant-breadcrumb > span:last-child {}
+.ant-breadcrumb > span:last-child .ant-breadcrumb-link {}

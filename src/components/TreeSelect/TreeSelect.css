@@ -1,0 +1,34 @@
+/* TreeSelect Override Styles */
+.ui-treeselect {}
+.ui-treeselect-dropdown {}
+.ui-treeselect-large {}
+.ui-treeselect-middle {}
+.ui-treeselect-small {}
+.ui-treeselect-error {}
+.ui-treeselect-warning {}
+.ui-treeselect-disabled {}
+
+/* Ant Design TreeSelect Overrides */
+.ant-tree-select {}
+.ant-tree-select:hover {}
+.ant-tree-select-focused {}
+.ant-tree-select-disabled {}
+.ant-tree-select-selector {}
+.ant-tree-select-selection-item {}
+.ant-tree-select-selection-placeholder {}
+.ant-tree-select-arrow {}
+.ant-tree-select-clear {}
+.ant-tree-select-multiple {}
+.ant-tree-select-multiple .ant-tree-select-selection-item {}
+.ant-tree-select-status-error {}
+.ant-tree-select-status-warning {}
+
+/* TreeSelect Dropdown */
+.ant-tree-select-dropdown {}
+.ant-tree-select-dropdown .ant-select-tree {}
+.ant-tree-select-dropdown .ant-select-tree-treenode {}
+.ant-tree-select-dropdown .ant-select-tree-node-content-wrapper {}
+.ant-tree-select-dropdown .ant-select-tree-node-content-wrapper:hover {}
+.ant-tree-select-dropdown .ant-select-tree-node-selected {}
+.ant-tree-select-dropdown .ant-select-tree-checkbox {}
+.ant-tree-select-dropdown .ant-select-tree-switcher {}

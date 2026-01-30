@@ -1,0 +1,475 @@
+/* ========================================
+   Custom Card Override Styles
+   ======================================== */
+
+.ui-card {}
+.ui-card-header {}
+.ui-card-body {}
+.ui-card-hoverable {}
+.ui-card-loading {}
+.ui-card-action {}
+.ui-card-action-icon {
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px;
+}
+.ui-card-action-icon:hover {
+  opacity: 0.7;
+}
+
+/* ========================================
+   Ant Design Card Component Overrides
+   All available Ant Design Card classes
+   ======================================== */
+
+/* Base Card */
+.ant-card {}
+.ant-card:hover {}
+.ant-card:focus {}
+.ant-card:active {}
+
+/* Card Bordered */
+.ant-card-bordered {}
+
+/* Card Hoverable */
+.ant-card-hoverable {}
+.ant-card-hoverable:hover {}
+.ant-card-hoverable:focus {}
+
+/* Card Loading */
+.ant-card-loading {}
+.ant-card-loading .ant-card-body {}
+
+/* ========================================
+   Card Header
+   ======================================== */
+
+/* Card Head */
+.ant-card-head {}
+
+/* Card Head Wrapper */
+.ant-card-head-wrapper {}
+
+/* Card Title */
+.ant-card-head-title {}
+
+/* Card Extra */
+.ant-card-extra {}
+
+/* ========================================
+   Card Body
+   ======================================== */
+
+/* Card Body */
+.ant-card-body {}
+
+/* Card Body with Tabs */
+.ant-card-contain-tabs {}
+.ant-card-contain-tabs .ant-card-head {}
+.ant-card-contain-tabs .ant-card-body {}
+
+/* ========================================
+   Card Cover
+   ======================================== */
+
+/* Card Cover */
+.ant-card-cover {}
+.ant-card-cover img {}
+.ant-card-cover > * {}
+
+/* ========================================
+   Card Actions
+   ======================================== */
+
+/* Card Actions Container */
+.ant-card-actions {}
+
+/* Card Action Item */
+.ant-card-actions > li {}
+.ant-card-actions > li:hover {}
+.ant-card-actions > li:focus {}
+.ant-card-actions > li:active {}
+
+/* Card Action Item Not Last */
+.ant-card-actions > li:not(:last-child) {}
+
+/* Card Action Split Line */
+.ant-card-actions > li > span {}
+.ant-card-actions > li > span:hover {}
+
+/* Action Icon */
+.ant-card-actions > li .anticon {}
+
+/* ========================================
+   Card Meta
+   ======================================== */
+
+/* Card Meta Container */
+.ant-card-meta {}
+
+/* Card Meta Avatar */
+.ant-card-meta-avatar {}
+
+/* Card Meta Detail */
+.ant-card-meta-detail {}
+
+/* Card Meta Title */
+.ant-card-meta-title {}
+
+/* Card Meta Description */
+.ant-card-meta-description {}
+
+/* ========================================
+   Card Grid
+   ======================================== */
+
+/* Card Grid Container */
+.ant-card-grid {}
+.ant-card-grid:hover {}
+.ant-card-grid:focus {}
+.ant-card-grid:active {}
+
+/* Hoverable Grid */
+.ant-card-grid-hoverable {}
+.ant-card-grid-hoverable:hover {}
+
+/* ========================================
+   Card Sizes
+   ======================================== */
+
+/* Small Card */
+.ant-card-small {}
+.ant-card-small .ant-card-head {}
+.ant-card-small .ant-card-head-title {}
+.ant-card-small .ant-card-extra {}
+.ant-card-small .ant-card-body {}
+.ant-card-small .ant-card-actions {}
+
+/* Default Card (no specific class, but for completeness) */
+.ant-card-default {}
+
+/* ========================================
+   Card Types
+   ======================================== */
+
+/* Card Type Inner */
+.ant-card-type-inner {}
+.ant-card-type-inner .ant-card-head {}
+.ant-card-type-inner .ant-card-body {}
+
+/* ========================================
+   Card with Tabs
+   ======================================== */
+
+/* Card Head Tabs */
+.ant-card-head-tabs {}
+.ant-card-head-tabs .ant-tabs {}
+.ant-card-head-tabs .ant-tabs-nav {}
+.ant-card-head-tabs .ant-tabs-tab {}
+
+/* ========================================
+   Card Loading State Details
+   ======================================== */
+
+/* Loading Content Placeholder */
+.ant-card-loading-content {}
+
+/* Loading Block */
+.ant-card-loading-block {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-card-rtl {}
+.ant-card-rtl .ant-card-extra {}
+.ant-card-rtl .ant-card-actions {}
+.ant-card-rtl .ant-card-actions > li:not(:last-child) {}
+.ant-card-rtl .ant-card-meta-avatar {}
+.ant-card-rtl .ant-card-meta-detail {}
+
+/* ========================================
+   Card in Different Contexts
+   ======================================== */
+
+/* Card in List */
+.ant-list-item .ant-card {}
+
+/* Card in Space */
+.ant-space-item .ant-card {}
+
+/* Card in Row/Col */
+.ant-col .ant-card {}
+
+/* Card in Modal */
+.ant-modal-body .ant-card {}
+
+/* Card in Drawer */
+.ant-drawer-body .ant-card {}
+
+/* ========================================
+   Interactive States
+   ======================================== */
+
+/* Focus Visible */
+.ant-card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.ant-card-grid:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+/* Disabled Card (custom) */
+.ant-card-disabled {
+  opacity: 0.6;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+/* Selected Card (custom) */
+.ant-card-selected {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* ========================================
+   Card with Different Content Types
+   ======================================== */
+
+/* Card with Image Only */
+.ant-card-no-body {
+  padding: 0;
+}
+
+/* Card with Centered Content */
+.ant-card-body-center {
+  text-align: center;
+}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-card {}
+  .ant-card-head {}
+  .ant-card-head-title {}
+  .ant-card-body {}
+  .ant-card-actions {}
+  .ant-card-grid {}
+  .ant-card-meta {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-card {
+    margin-bottom: 16px;
+  }
+  
+  .ant-card-head {
+    padding: 12px;
+  }
+  
+  .ant-card-body {
+    padding: 12px;
+  }
+  
+  .ant-card-actions > li {
+    margin: 8px 0;
+  }
+  
+  .ant-card-meta-title {
+    font-size: 14px;
+  }
+  
+  /* Stack grid items on mobile */
+  .ant-card-grid {
+    width: 100% !important;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-card {}
+.dark .ant-card-bordered {}
+.dark .ant-card-head {}
+.dark .ant-card-body {}
+.dark .ant-card-actions {}
+.dark .ant-card-actions > li {}
+.dark .ant-card-grid {}
+.dark .ant-card-meta-title {}
+.dark .ant-card-meta-description {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-card {
+    border: 1px solid #d9d9d9;
+    page-break-inside: avoid;
+  }
+  
+  .ant-card-actions {
+    display: none;
+  }
+  
+  .ant-card-extra {
+    display: none;
+  }
+  
+  .ant-card-hoverable {
+    box-shadow: none;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-card,
+  .ant-card-hoverable:hover,
+  .ant-card-grid:hover,
+  .ant-card-actions > li:hover {
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-card {
+    border-width: 2px;
+  }
+  
+  .ant-card-bordered {
+    border-width: 3px;
+  }
+  
+  .ant-card-actions > li:not(:last-child) {
+    border-right-width: 2px;
+  }
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Card with Shadow */
+.ant-card-shadow {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ant-card-shadow:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Card with Strong Shadow */
+.ant-card-shadow-strong {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Borderless Card */
+.ant-card-borderless {
+  border: none;
+  box-shadow: none;
+}
+
+/* Rounded Card */
+.ant-card-rounded {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ant-card-rounded .ant-card-cover img {
+  border-radius: 12px 12px 0 0;
+}
+
+/* Card with Gradient Header */
+.ant-card-gradient-header .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.ant-card-gradient-header .ant-card-head-title {
+  color: #fff;
+}
+
+.ant-card-gradient-header .ant-card-extra {
+  color: #fff;
+}
+
+/* Colorful Card Borders */
+.ant-card-border-primary {
+  border-top: 4px solid #1890ff;
+}
+
+.ant-card-border-success {
+  border-top: 4px solid #52c41a;
+}
+
+.ant-card-border-warning {
+  border-top: 4px solid #faad14;
+}
+
+.ant-card-border-danger {
+  border-top: 4px solid #ff4d4f;
+}
+
+/* Card Hover Effects */
+.ant-card-hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.ant-card-hover-scale:hover {
+  transform: scale(1.02);
+}
+
+.ant-card-hover-glow:hover {
+  box-shadow: 0 0 20px rgba(24, 144, 255, 0.5);
+}
+
+/* Compact Card */
+.ant-card-compact .ant-card-head {
+  padding: 8px 12px;
+  min-height: auto;
+}
+
+.ant-card-compact .ant-card-body {
+  padding: 12px;
+}
+
+/* Full Height Card */
+.ant-card-full-height {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-card-full-height .ant-card-body {
+  flex: 1;
+}
+
+/* Skeleton Loading Animation */
+@keyframes cardSkeletonLoading {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.ant-card-loading .ant-card-loading-block {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 37%, #f0f0f0 63%);
+  background-size: 400px 100%;
+  animation: cardSkeletonLoading 1.4s ease infinite;
+}

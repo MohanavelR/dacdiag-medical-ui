@@ -1,0 +1,323 @@
+/* ========================================
+   Custom Avatar Override Styles
+   ======================================== */
+
+.ui-avatar {}
+.ui-avatar-large {}
+.ui-avatar-default {}
+.ui-avatar-small {}
+.ui-avatar-circle {}
+.ui-avatar-square {}
+.ui-avatar-group {}
+
+/* ========================================
+   Ant Design Avatar Component Overrides
+   All available Ant Design Avatar classes
+   ======================================== */
+
+/* Base Avatar Container */
+.ant-avatar {}
+
+/* Avatar Types */
+.ant-avatar-image {}
+.ant-avatar-string {}
+.ant-avatar-icon {}
+
+/* Avatar Image Element */
+.ant-avatar > img {}
+
+/* Avatar Sizes */
+.ant-avatar-lg {}
+.ant-avatar-sm {}
+
+/* Avatar Shapes */
+.ant-avatar-circle {}
+.ant-avatar-square {}
+
+/* ========================================
+   Avatar Group Styles
+   ======================================== */
+
+/* Avatar Group Container */
+.ant-avatar-group {}
+
+/* Avatars within Group */
+.ant-avatar-group .ant-avatar {}
+
+/* Overlapping Avatars (not first child) */
+.ant-avatar-group .ant-avatar:not(:first-child) {}
+
+/* Avatar Group Popover */
+.ant-avatar-group-popover {}
+
+/* Popover Content */
+.ant-avatar-group-popover .ant-popover-inner-content {}
+
+/* Avatars in Popover */
+.ant-avatar-group-popover .ant-avatar {}
+
+/* ========================================
+   Avatar Size Combinations
+   ======================================== */
+
+/* Large Circle Avatar */
+.ant-avatar-lg.ant-avatar-circle {}
+
+/* Large Square Avatar */
+.ant-avatar-lg.ant-avatar-square {}
+
+/* Small Circle Avatar */
+.ant-avatar-sm.ant-avatar-circle {}
+
+/* Small Square Avatar */
+.ant-avatar-sm.ant-avatar-square {}
+
+/* ========================================
+   Avatar Content Type Combinations
+   ======================================== */
+
+/* Image Avatar - Circle */
+.ant-avatar-image.ant-avatar-circle {}
+
+/* Image Avatar - Square */
+.ant-avatar-image.ant-avatar-square {}
+
+/* Icon Avatar - Circle */
+.ant-avatar-icon.ant-avatar-circle {}
+
+/* Icon Avatar - Square */
+.ant-avatar-icon.ant-avatar-square {}
+
+/* String Avatar - Circle */
+.ant-avatar-string.ant-avatar-circle {}
+
+/* String Avatar - Square */
+.ant-avatar-string.ant-avatar-square {}
+
+/* ========================================
+   Avatar Group Size Variants
+   ======================================== */
+
+/* Large Avatars in Group */
+.ant-avatar-group .ant-avatar-lg {}
+
+/* Small Avatars in Group */
+.ant-avatar-group .ant-avatar-sm {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-avatar-rtl {}
+.ant-avatar-group-rtl {}
+.ant-avatar-group-rtl .ant-avatar:not(:first-child) {}
+
+/* ========================================
+   Interactive States
+   ======================================== */
+
+/* Hover State */
+.ant-avatar:hover {}
+
+/* Focus State */
+.ant-avatar:focus {}
+.ant-avatar:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Active/Pressed State */
+.ant-avatar:active {}
+
+/* Disabled State (custom) */
+.ant-avatar-disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   Avatar with Badge
+   ======================================== */
+
+/* Avatar wrapped in Badge */
+.ant-badge .ant-avatar {}
+
+/* Badge on Avatar */
+.ant-badge-status .ant-avatar {}
+
+/* ========================================
+   Avatar Loading State
+   ======================================== */
+
+/* Loading Avatar (custom) */
+.ant-avatar-loading {}
+
+/* Loading Icon */
+.ant-avatar-loading .ant-avatar-icon {}
+
+/* ========================================
+   Avatar Error State
+   ======================================== */
+
+/* Image Load Error State (custom) */
+.ant-avatar-error {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-avatar {}
+  .ant-avatar-lg {}
+  .ant-avatar-sm {}
+  .ant-avatar-group {}
+  .ant-avatar-group .ant-avatar {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-avatar {}
+  .ant-avatar-group {}
+  .ant-avatar-group-popover {}
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-avatar {}
+.dark .ant-avatar-image {}
+.dark .ant-avatar-string {}
+.dark .ant-avatar-icon {}
+.dark .ant-avatar-group {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-avatar {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .ant-avatar-group-popover {
+    display: none;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-avatar,
+  .ant-avatar-group .ant-avatar {
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-avatar {
+    border: 2px solid currentColor;
+  }
+  .ant-avatar-group .ant-avatar {
+    border: 2px solid currentColor;
+  }
+}
+
+/* ========================================
+   Avatar Dropdown/Menu Integration
+   ======================================== */
+
+/* Avatar in Dropdown */
+.ant-dropdown-menu .ant-avatar {}
+
+/* Avatar in Menu Item */
+.ant-menu-item .ant-avatar {}
+
+/* ========================================
+   Avatar List Integration
+   ======================================== */
+
+/* Avatar in List */
+.ant-list-item-meta-avatar .ant-avatar {}
+
+/* ========================================
+   Avatar Card Integration
+   ======================================== */
+
+/* Avatar in Card */
+.ant-card-meta-avatar .ant-avatar {}
+
+/* ========================================
+   Avatar Comment Integration
+   ======================================== */
+
+/* Avatar in Comment */
+.ant-comment-avatar .ant-avatar {}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Bordered Avatar */
+.ant-avatar-bordered {
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Shadow Avatar */
+.ant-avatar-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Clickable Avatar */
+.ant-avatar-clickable {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.ant-avatar-clickable:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Online Status Indicator */
+.ant-avatar-status-online::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 25%;
+  height: 25%;
+  background-color: #52c41a;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.ant-avatar-status-offline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 25%;
+  height: 25%;
+  background-color: #d9d9d9;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.ant-avatar-status-busy::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 25%;
+  height: 25%;
+  background-color: #ff4d4f;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}

@@ -1,0 +1,33 @@
+/* Progress Override Styles */
+.ui-progress {}
+.ui-progress-line {}
+.ui-progress-circle {}
+.ui-progress-dashboard {}
+.ui-progress-success {}
+.ui-progress-exception {}
+.ui-progress-normal {}
+.ui-progress-active {}
+
+/* Ant Design Progress Overrides */
+.ant-progress {}
+.ant-progress-line {}
+.ant-progress-outer {}
+.ant-progress-inner {}
+.ant-progress-bg {}
+.ant-progress-success-bg {}
+.ant-progress-text {}
+.ant-progress-status-success {}
+.ant-progress-status-success .ant-progress-bg {}
+.ant-progress-status-exception {}
+.ant-progress-status-exception .ant-progress-bg {}
+.ant-progress-status-active {}
+.ant-progress-status-active .ant-progress-bg::before {}
+.ant-progress-circle {}
+.ant-progress-circle-trail {}
+.ant-progress-circle-path {}
+.ant-progress-circle .ant-progress-text {}
+.ant-progress-dashboard {}
+.ant-progress-steps {}
+.ant-progress-steps-item {}
+.ant-progress-small {}
+.ant-progress-small .ant-progress-text {}

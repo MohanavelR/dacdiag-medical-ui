@@ -1,0 +1,316 @@
+/* ========================================
+   Custom Breadcrumb Override Styles
+   ======================================== */
+
+.ui-breadcrumb {}
+
+/* ========================================
+   Ant Design Breadcrumb Component Overrides
+   All available Ant Design Breadcrumb classes
+   ======================================== */
+
+/* Base Breadcrumb Container */
+.ant-breadcrumb {}
+
+/* Breadcrumb Link */
+.ant-breadcrumb-link {}
+.ant-breadcrumb-link:hover {}
+.ant-breadcrumb-link:focus {}
+.ant-breadcrumb-link:active {}
+
+/* Breadcrumb Link with Anchor */
+.ant-breadcrumb-link a {}
+.ant-breadcrumb-link a:hover {}
+.ant-breadcrumb-link a:focus {}
+.ant-breadcrumb-link a:active {}
+
+/* Breadcrumb Separator */
+.ant-breadcrumb-separator {}
+
+/* Last Breadcrumb Item (current page) */
+.ant-breadcrumb > span:last-child {}
+.ant-breadcrumb > span:last-child .ant-breadcrumb-link {}
+.ant-breadcrumb > span:last-child .ant-breadcrumb-link a {}
+
+/* ========================================
+   Breadcrumb with Overlay (Dropdown)
+   ======================================== */
+
+/* Breadcrumb Overlay Menu */
+.ant-breadcrumb-overlay {}
+
+/* Breadcrumb Overlay Link */
+.ant-breadcrumb-overlay-link {}
+.ant-breadcrumb-overlay-link:hover {}
+
+/* Breadcrumb with Dropdown Icon */
+.ant-breadcrumb .anticon-down {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-breadcrumb-rtl {}
+.ant-breadcrumb-rtl .ant-breadcrumb-separator {}
+
+/* ========================================
+   Breadcrumb Items
+   ======================================== */
+
+/* Individual Breadcrumb Item */
+.ant-breadcrumb > span {}
+
+/* Breadcrumb Item with Menu */
+.ant-breadcrumb-overlay-menu {}
+
+/* ========================================
+   Interactive States
+   ======================================== */
+
+/* Focus Visible for Keyboard Navigation */
+.ant-breadcrumb-link:focus-visible,
+.ant-breadcrumb-link a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Disabled Breadcrumb Link (custom) */
+.ant-breadcrumb-link-disabled {
+  pointer-events: none;
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Active/Current Page */
+.ant-breadcrumb-link-active {
+  font-weight: 600;
+  color: inherit;
+}
+
+/* ========================================
+   Breadcrumb with Icons
+   ======================================== */
+
+/* Icon in Breadcrumb Item */
+.ant-breadcrumb-link .anticon {}
+
+/* Icon with Text */
+.ant-breadcrumb-link .anticon + span {}
+
+/* Home Icon */
+.ant-breadcrumb-link .anticon-home {}
+
+/* ========================================
+   Breadcrumb Separators Variants
+   ======================================== */
+
+/* Custom Separator Icon */
+.ant-breadcrumb-separator .anticon {}
+
+/* Slash Separator */
+.ant-breadcrumb-separator:has(span:not(.anticon)) {}
+
+/* Arrow Separator */
+.ant-breadcrumb-separator .anticon-right {}
+
+/* ========================================
+   Breadcrumb in Different Contexts
+   ======================================== */
+
+/* Breadcrumb in Page Header */
+.ant-page-header .ant-breadcrumb {}
+
+/* Breadcrumb in Card */
+.ant-card .ant-breadcrumb {}
+
+/* Breadcrumb in Layout Header */
+.ant-layout-header .ant-breadcrumb {}
+
+/* ========================================
+   Breadcrumb with Menu/Dropdown
+   ======================================== */
+
+/* Breadcrumb Item with Dropdown */
+.ant-breadcrumb > .ant-dropdown-trigger {}
+
+/* Dropdown Menu in Breadcrumb */
+.ant-dropdown-menu.ant-breadcrumb-menu {}
+
+/* Menu Item in Breadcrumb Dropdown */
+.ant-breadcrumb-menu .ant-dropdown-menu-item {}
+.ant-breadcrumb-menu .ant-dropdown-menu-item:hover {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-breadcrumb {}
+  .ant-breadcrumb-link {}
+  .ant-breadcrumb-separator {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-breadcrumb {
+    font-size: 12px;
+  }
+  
+  .ant-breadcrumb-separator {
+    margin: 0 4px;
+  }
+  
+  /* Hide middle items on mobile (custom utility) */
+  .ant-breadcrumb-responsive > span:not(:first-child):not(:last-child):not(:nth-last-child(2)) {
+    display: none;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-breadcrumb {}
+.dark .ant-breadcrumb-link {}
+.dark .ant-breadcrumb-link a {}
+.dark .ant-breadcrumb-link:hover {}
+.dark .ant-breadcrumb-separator {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-breadcrumb {
+    page-break-inside: avoid;
+  }
+  
+  .ant-breadcrumb-link a {
+    text-decoration: underline;
+  }
+  
+  /* Show full URL in print */
+  .ant-breadcrumb-link a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #666;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-breadcrumb-link,
+  .ant-breadcrumb-link a {
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-breadcrumb-link {
+    text-decoration: underline;
+  }
+  
+  .ant-breadcrumb-separator {
+    font-weight: bold;
+  }
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Compact Breadcrumb */
+.ant-breadcrumb-compact {
+  font-size: 12px;
+}
+
+.ant-breadcrumb-compact .ant-breadcrumb-separator {
+  margin: 0 4px;
+}
+
+/* Large Breadcrumb */
+.ant-breadcrumb-large {
+  font-size: 16px;
+}
+
+.ant-breadcrumb-large .ant-breadcrumb-separator {
+  margin: 0 12px;
+}
+
+/* Breadcrumb with Background */
+.ant-breadcrumb-background {
+  background-color: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* Breadcrumb with Border */
+.ant-breadcrumb-bordered {
+  border: 1px solid #d9d9d9;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* Breadcrumb with Shadow */
+.ant-breadcrumb-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* Breadcrumb with Colored Separators */
+.ant-breadcrumb-separator-primary {
+  color: #1890ff;
+}
+
+.ant-breadcrumb-separator-success {
+  color: #52c41a;
+}
+
+.ant-breadcrumb-separator-warning {
+  color: #faad14;
+}
+
+.ant-breadcrumb-separator-danger {
+  color: #ff4d4f;
+}
+
+/* Animated Separator (custom) */
+.ant-breadcrumb-separator-animated .anticon {
+  animation: separatorPulse 2s ease-in-out infinite;
+}
+
+@keyframes separatorPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(0.9);
+  }
+}
+
+/* Breadcrumb with Tooltip on Hover */
+.ant-breadcrumb-link[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 8px;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 12px;
+  white-space: nowrap;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 1000;
+}

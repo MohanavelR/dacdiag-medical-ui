@@ -1,0 +1,32 @@
+/* Dropdown Override Styles */
+.ui-dropdown {}
+.ui-dropdown-disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Ant Design Dropdown Overrides */
+.ant-dropdown {}
+.ant-dropdown-menu {}
+.ant-dropdown-menu-item {}
+.ant-dropdown-menu-item:hover {}
+.ant-dropdown-menu-item-active {}
+.ant-dropdown-menu-item-selected {}
+.ant-dropdown-menu-item-disabled {}
+.ant-dropdown-menu-item-danger {}
+.ant-dropdown-menu-item-danger:hover {}
+.ant-dropdown-menu-submenu {}
+.ant-dropdown-menu-submenu-title {}
+.ant-dropdown-menu-item-divider {}
+.ant-dropdown-menu-item-icon {}
+
+/* Dropdown Overlay */
+.ui-dropdown-overlay {}
+.ui-dropdown-overlay .ant-dropdown-menu {}
+
+/* Dropdown Button */
+.ui-dropdown-button {}
+.ui-dropdown-button-disabled {}
+.ant-dropdown-button {}
+.ant-dropdown-button .ant-btn {}
+.ant-dropdown-button .ant-btn-icon-only {}

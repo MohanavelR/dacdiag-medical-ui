@@ -1,0 +1,446 @@
+/* ========================================
+   Custom Checkbox Override Styles
+   ======================================== */
+
+.ui-checkbox {}
+.ui-checkbox-disabled {}
+.ui-checkbox-group {}
+.ui-checkbox-group-disabled {}
+
+/* ========================================
+   Ant Design Checkbox Component Overrides
+   All available Ant Design Checkbox classes
+   ======================================== */
+
+/* Base Checkbox */
+.ant-checkbox {}
+.ant-checkbox:hover {}
+.ant-checkbox:focus {}
+.ant-checkbox:active {}
+
+/* Checkbox Input (hidden) */
+.ant-checkbox-input {}
+.ant-checkbox-input:focus {}
+
+/* Checkbox Inner (visible box) */
+.ant-checkbox-inner {}
+.ant-checkbox-inner:hover {}
+.ant-checkbox-inner::after {}
+
+/* Checked State */
+.ant-checkbox-checked {}
+.ant-checkbox-checked:hover {}
+.ant-checkbox-checked .ant-checkbox-inner {}
+.ant-checkbox-checked .ant-checkbox-inner::after {}
+.ant-checkbox-checked::after {}
+
+/* Disabled State */
+.ant-checkbox-disabled {}
+.ant-checkbox-disabled:hover {}
+.ant-checkbox-disabled .ant-checkbox-input {}
+.ant-checkbox-disabled .ant-checkbox-inner {}
+.ant-checkbox-disabled .ant-checkbox-inner::after {}
+.ant-checkbox-disabled + span {}
+
+/* Checked + Disabled */
+.ant-checkbox-checked.ant-checkbox-disabled {}
+.ant-checkbox-checked.ant-checkbox-disabled .ant-checkbox-inner {}
+.ant-checkbox-checked.ant-checkbox-disabled .ant-checkbox-inner::after {}
+
+/* Indeterminate State */
+.ant-checkbox-indeterminate {}
+.ant-checkbox-indeterminate:hover {}
+.ant-checkbox-indeterminate .ant-checkbox-inner {}
+.ant-checkbox-indeterminate .ant-checkbox-inner::after {}
+
+/* Indeterminate + Disabled */
+.ant-checkbox-indeterminate.ant-checkbox-disabled {}
+.ant-checkbox-indeterminate.ant-checkbox-disabled .ant-checkbox-inner {}
+.ant-checkbox-indeterminate.ant-checkbox-disabled .ant-checkbox-inner::after {}
+
+/* ========================================
+   Checkbox Wrapper
+   ======================================== */
+
+/* Checkbox Wrapper (label container) */
+.ant-checkbox-wrapper {}
+.ant-checkbox-wrapper:hover {}
+.ant-checkbox-wrapper:focus {}
+.ant-checkbox-wrapper:active {}
+
+/* Wrapper Disabled */
+.ant-checkbox-wrapper-disabled {}
+.ant-checkbox-wrapper-disabled:hover {}
+
+/* Wrapper Spacing */
+.ant-checkbox-wrapper + .ant-checkbox-wrapper {}
+
+/* Wrapper Checked */
+.ant-checkbox-wrapper-checked {}
+
+/* Wrapper with Input */
+.ant-checkbox-wrapper-in-form-item {}
+
+/* ========================================
+   Checkbox Group
+   ======================================== */
+
+/* Checkbox Group Container */
+.ant-checkbox-group {}
+
+/* Checkbox Group Item */
+.ant-checkbox-group-item {}
+.ant-checkbox-group-item:hover {}
+.ant-checkbox-group-item + .ant-checkbox-group-item {}
+
+/* Group with Row Layout */
+.ant-checkbox-group-row {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-checkbox-rtl {}
+.ant-checkbox-wrapper-rtl {}
+.ant-checkbox-wrapper-rtl + .ant-checkbox-wrapper-rtl {}
+.ant-checkbox-group-rtl {}
+.ant-checkbox-group-rtl .ant-checkbox-group-item {}
+
+/* ========================================
+   Focus Visible (Keyboard Navigation)
+   ======================================== */
+
+.ant-checkbox-input:focus-visible + .ant-checkbox-inner {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+.ant-checkbox-wrapper:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ========================================
+   Checkbox in Form
+   ======================================== */
+
+/* Checkbox in Form Item */
+.ant-form-item .ant-checkbox-wrapper {}
+
+/* Checkbox with Validation */
+.ant-form-item-has-error .ant-checkbox-wrapper {}
+.ant-form-item-has-error .ant-checkbox .ant-checkbox-inner {}
+
+.ant-form-item-has-warning .ant-checkbox-wrapper {}
+.ant-form-item-has-warning .ant-checkbox .ant-checkbox-inner {}
+
+.ant-form-item-has-success .ant-checkbox-wrapper {}
+
+/* ========================================
+   Checkbox in Different Contexts
+   ======================================== */
+
+/* Checkbox in Table */
+.ant-table-selection-column .ant-checkbox-wrapper {}
+
+/* Checkbox in Tree */
+.ant-tree-checkbox {}
+.ant-tree-checkbox-checked {}
+.ant-tree-checkbox-indeterminate {}
+
+/* Checkbox in Transfer */
+.ant-transfer-list-content-item .ant-checkbox-wrapper {}
+
+/* Checkbox in Card */
+.ant-card .ant-checkbox-wrapper {}
+
+/* Checkbox in List */
+.ant-list-item .ant-checkbox-wrapper {}
+
+/* ========================================
+   Checkbox Animation
+   ======================================== */
+
+/* Checkbox Zoom Animation */
+.ant-checkbox-zoom-enter {}
+.ant-checkbox-zoom-enter-active {}
+.ant-checkbox-zoom-leave {}
+.ant-checkbox-zoom-leave-active {}
+
+/* Ripple Effect (when clicked) */
+.ant-checkbox::after {
+  /* Ripple animation */
+}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-checkbox {}
+  .ant-checkbox-wrapper {}
+  .ant-checkbox-group {}
+  .ant-checkbox-group-item {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-checkbox-inner {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .ant-checkbox-wrapper {
+    font-size: 14px;
+  }
+  
+  .ant-checkbox-wrapper + .ant-checkbox-wrapper {
+    margin-left: 0;
+    margin-top: 8px;
+  }
+  
+  .ant-checkbox-group-item {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 8px;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-checkbox {}
+.dark .ant-checkbox-inner {}
+.dark .ant-checkbox-checked .ant-checkbox-inner {}
+.dark .ant-checkbox-disabled .ant-checkbox-inner {}
+.dark .ant-checkbox-wrapper {}
+.dark .ant-checkbox-group {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-checkbox-inner {
+    border: 2px solid #000;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  
+  .ant-checkbox-checked .ant-checkbox-inner::after {
+    border-color: #000;
+  }
+  
+  .ant-checkbox-disabled {
+    opacity: 0.5;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-checkbox,
+  .ant-checkbox-inner,
+  .ant-checkbox-inner::after,
+  .ant-checkbox::after,
+  .ant-checkbox-zoom-enter,
+  .ant-checkbox-zoom-enter-active,
+  .ant-checkbox-zoom-leave,
+  .ant-checkbox-zoom-leave-active {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-checkbox-inner {
+    border-width: 2px;
+  }
+  
+  .ant-checkbox-checked .ant-checkbox-inner {
+    border-width: 2px;
+  }
+  
+  .ant-checkbox-indeterminate .ant-checkbox-inner {
+    border-width: 2px;
+  }
+  
+  .ant-checkbox:hover .ant-checkbox-inner {
+    border-width: 3px;
+  }
+}
+
+/* Screen Reader Only */
+.ant-checkbox-input:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Large Checkbox */
+.ant-checkbox-lg .ant-checkbox-inner {
+  width: 20px;
+  height: 20px;
+}
+
+.ant-checkbox-lg .ant-checkbox-inner::after {
+  width: 7px;
+  height: 11px;
+}
+
+/* Small Checkbox */
+.ant-checkbox-sm .ant-checkbox-inner {
+  width: 14px;
+  height: 14px;
+}
+
+.ant-checkbox-sm .ant-checkbox-inner::after {
+  width: 5px;
+  height: 8px;
+}
+
+/* Colorful Checkboxes */
+.ant-checkbox-success.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #52c41a;
+  border-color: #52c41a;
+}
+
+.ant-checkbox-warning.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #faad14;
+  border-color: #faad14;
+}
+
+.ant-checkbox-danger.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #ff4d4f;
+  border-color: #ff4d4f;
+}
+
+.ant-checkbox-info.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #1890ff;
+  border-color: #1890ff;
+}
+
+/* Rounded Checkbox */
+.ant-checkbox-rounded .ant-checkbox-inner {
+  border-radius: 50%;
+}
+
+/* Bordered Checkbox Wrapper */
+.ant-checkbox-wrapper-bordered {
+  border: 1px solid #d9d9d9;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.ant-checkbox-wrapper-bordered:hover {
+  border-color: #40a9ff;
+}
+
+.ant-checkbox-wrapper-bordered.ant-checkbox-wrapper-checked {
+  border-color: #1890ff;
+  background-color: #e6f7ff;
+}
+
+/* Checkbox with Badge */
+.ant-checkbox-wrapper-badge {
+  position: relative;
+}
+
+.ant-checkbox-wrapper-badge .ant-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+/* Checkbox Card Style */
+.ant-checkbox-card {
+  border: 1px solid #d9d9d9;
+  padding: 12px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.ant-checkbox-card:hover {
+  border-color: #40a9ff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ant-checkbox-card.ant-checkbox-wrapper-checked {
+  border-color: #1890ff;
+  background-color: #e6f7ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* Checkbox Group Vertical */
+.ant-checkbox-group-vertical .ant-checkbox-group-item {
+  display: block;
+  margin-right: 0;
+  margin-bottom: 8px;
+}
+
+/* Checkbox Group with Buttons */
+.ant-checkbox-group-button .ant-checkbox-group-item {
+  margin-right: 0;
+}
+
+.ant-checkbox-group-button .ant-checkbox-wrapper {
+  display: inline-block;
+  padding: 4px 15px;
+  border: 1px solid #d9d9d9;
+  border-left-width: 0;
+  background: #fff;
+  transition: all 0.3s;
+}
+
+.ant-checkbox-group-button .ant-checkbox-group-item:first-child .ant-checkbox-wrapper {
+  border-left-width: 1px;
+  border-radius: 4px 0 0 4px;
+}
+
+.ant-checkbox-group-button .ant-checkbox-group-item:last-child .ant-checkbox-wrapper {
+  border-radius: 0 4px 4px 0;
+}
+
+.ant-checkbox-group-button .ant-checkbox-wrapper:hover {
+  color: #40a9ff;
+  border-color: #40a9ff;
+}
+
+.ant-checkbox-group-button .ant-checkbox-wrapper-checked {
+  background-color: #1890ff;
+  border-color: #1890ff;
+  color: #fff;
+  z-index: 1;
+}
+
+/* Animated Checkbox */
+.ant-checkbox-animated .ant-checkbox-inner {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ant-checkbox-animated:hover .ant-checkbox-inner {
+  transform: scale(1.1);
+}
+
+.ant-checkbox-animated.ant-checkbox-checked .ant-checkbox-inner {
+  animation: checkboxBounce 0.4s ease-in-out;
+}
+
+@keyframes checkboxBounce {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}

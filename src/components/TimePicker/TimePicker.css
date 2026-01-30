@@ -1,0 +1,25 @@
+/* TimePicker Override Styles */
+.ui-timepicker {}
+.ui-timepicker-dropdown {}
+.ui-timepicker-large {}
+.ui-timepicker-middle {}
+.ui-timepicker-small {}
+.ui-timepicker-error {}
+.ui-timepicker-warning {}
+.ui-timepicker-disabled {}
+.ui-timerangepicker {}
+.ui-timerangepicker-large {}
+.ui-timerangepicker-small {}
+.ui-timerangepicker-disabled {}
+
+/* Ant Design TimePicker Overrides */
+.ant-picker-time {}
+.ant-picker-time-panel {}
+.ant-picker-time-panel-column {}
+.ant-picker-time-panel-column > li {}
+.ant-picker-time-panel-column > li:hover {}
+.ant-picker-time-panel-column > li.ant-picker-time-panel-cell-selected {}
+.ant-picker-time-panel-column > li.ant-picker-time-panel-cell-disabled {}
+.ant-picker-time-panel-cell-inner {}
+.ant-picker-now {}
+.ant-picker-now-btn {}

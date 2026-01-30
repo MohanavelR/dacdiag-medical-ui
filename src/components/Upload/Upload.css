@@ -1,0 +1,65 @@
+/* Upload Override Styles */
+.ui-upload {}
+.ui-upload-text {}
+.ui-upload-picture {}
+.ui-upload-picture-card {}
+.ui-upload-picture-circle {}
+.ui-upload-disabled {}
+.ui-upload-button {}
+.ui-upload-button-text {
+  margin-top: 8px;
+}
+.ui-upload-dragger {}
+.ui-upload-dragger-disabled {}
+.ui-upload-dragger-content {
+  padding: 20px;
+  text-align: center;
+}
+.ui-upload-dragger-icon {}
+.ui-upload-dragger-text {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+.ui-upload-dragger-hint {
+  font-size: 14px;
+  opacity: 0.65;
+}
+
+/* Ant Design Upload Overrides */
+.ant-upload {}
+.ant-upload-btn {}
+.ant-upload-disabled {}
+.ant-upload-select {}
+.ant-upload-select:hover {}
+.ant-upload-list {}
+.ant-upload-list-item {}
+.ant-upload-list-item:hover {}
+.ant-upload-list-item-name {}
+.ant-upload-list-item-info {}
+.ant-upload-list-item-actions {}
+.ant-upload-list-item-action {}
+.ant-upload-list-item-thumbnail {}
+.ant-upload-list-item-image {}
+.ant-upload-list-item-progress {}
+.ant-upload-list-item-error {}
+.ant-upload-list-item-done {}
+
+/* Picture Card */
+.ant-upload-list-picture-card {}
+.ant-upload-list-picture-card-container {}
+.ant-upload-list-picture-card .ant-upload-list-item {}
+.ant-upload-list-picture-card .ant-upload-list-item-info {}
+.ant-upload-list-picture-card .ant-upload-list-item-thumbnail {}
+.ant-upload-list-picture-card .ant-upload-list-item-actions {}
+
+/* Picture Circle */
+.ant-upload-list-picture-circle {}
+
+/* Dragger */
+.ant-upload-drag {}
+.ant-upload-drag:hover {}
+.ant-upload-drag-hover {}
+.ant-upload-drag-container {}
+.ant-upload-drag-icon {}
+.ant-upload-text {}
+.ant-upload-hint {}

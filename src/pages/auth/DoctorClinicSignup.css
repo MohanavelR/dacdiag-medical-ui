@@ -1,0 +1,399 @@
+/* Fade In */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.8s ease forwards;
+}
+
+/* Fade In Down */
+@keyframes fade-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in-down {
+  animation: fade-in-down 0.8s ease forwards;
+}
+
+/* Fade In Up */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease forwards;
+}
+
+/* Slide In Left */
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.animate-slide-in-left {
+  animation: slide-in-left 0.8s ease forwards;
+}
+
+/* Slide In Right */
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.animate-slide-in-right {
+  animation: slide-in-right 0.8s ease forwards;
+}
+
+/* Shake */
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+.animate-shake {
+  animation: shake 0.3s ease;
+}
+
+/* Pulse Slow */
+@keyframes pulse-slow {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+/* Bounce Slow */
+@keyframes bounce-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.animate-bounce-slow {
+  animation: bounce-slow 2s ease-in-out infinite;
+}
+
+/* Float (for decorative circles) */
+@keyframes float {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-20px);
+  }
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Animation Delay Utility */
+.animation-delay-2s {
+  animation-delay: 2s;
+}
+
+/* Custom Ant Design Input Styles */
+.custom-input {
+  padding: 12px 16px !important;
+  border-radius: 8px !important;
+  border: 2px solid #e5e7eb !important;
+  font-size: 14px !important;
+  transition: all 0.3s !important;
+  height: 48px !important;
+}
+
+.custom-input:hover {
+  border-color: #d1d5db !important;
+}
+
+.custom-input:focus,
+.custom-input.ant-input-focused {
+  border-color: #9333ea !important;
+  box-shadow: 0 0 0 4px rgba(147, 51, 234, 0.1) !important;
+  outline: none !important;
+}
+
+.custom-input.ant-input-status-error {
+  border-color: #ef4444 !important;
+  animation: shake 0.3s ease;
+}
+
+.custom-input.ant-input-status-error:focus {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.1) !important;
+}
+
+/* Custom TextArea Styles */
+.custom-textarea {
+  padding: 12px 16px !important;
+  border-radius: 8px !important;
+  border: 2px solid #e5e7eb !important;
+  font-size: 14px !important;
+  transition: all 0.3s !important;
+  resize: none !important;
+}
+
+.custom-textarea:hover {
+  border-color: #d1d5db !important;
+}
+
+.custom-textarea:focus,
+.custom-textarea.ant-input-focused {
+  border-color: #9333ea !important;
+  box-shadow: 0 0 0 4px rgba(147, 51, 234, 0.1) !important;
+  outline: none !important;
+}
+
+.custom-textarea.ant-input-status-error {
+  border-color: #ef4444 !important;
+  animation: shake 0.3s ease;
+}
+
+/* Custom Select Styles */
+.custom-select .ant-select-selector {
+  padding: 4px 16px !important;
+  border-radius: 8px !important;
+  border: 2px solid #e5e7eb !important;
+  height: 48px !important;
+  transition: all 0.3s !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.custom-select:hover .ant-select-selector {
+  border-color: #d1d5db !important;
+}
+
+.custom-select.ant-select-focused .ant-select-selector {
+  border-color: #9333ea !important;
+  box-shadow: 0 0 0 4px rgba(147, 51, 234, 0.1) !important;
+  outline: none !important;
+}
+
+.custom-select.ant-select-status-error .ant-select-selector {
+  border-color: #ef4444 !important;
+  animation: shake 0.3s ease;
+}
+
+.custom-select.ant-select-status-error.ant-select-focused .ant-select-selector {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.1) !important;
+}
+
+.custom-select .ant-select-selection-placeholder {
+  line-height: 38px !important;
+  color: #9ca3af !important;
+}
+
+.custom-select .ant-select-selection-item {
+  line-height: 38px !important;
+  padding: 0 !important;
+}
+
+/* Custom Radio Styles */
+.custom-radio .ant-radio {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+.custom-radio .ant-radio-inner {
+  width: 20px !important;
+  height: 20px !important;
+  border-width: 2px !important;
+}
+
+.custom-radio .ant-radio-checked .ant-radio-inner {
+  border-color: #9333ea !important;
+  background-color: #9333ea !important;
+}
+
+.custom-radio .ant-radio:hover .ant-radio-inner {
+  border-color: #9333ea !important;
+}
+
+.custom-radio .ant-radio-checked::after {
+  border-color: #9333ea !important;
+}
+
+.custom-radio:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s;
+}
+
+/* Custom DatePicker Styles */
+.custom-input.ant-picker {
+  padding: 12px 16px !important;
+  border-radius: 8px !important;
+  border: 2px solid #e5e7eb !important;
+  height: 48px !important;
+  transition: all 0.3s !important;
+}
+
+.custom-input.ant-picker:hover {
+  border-color: #d1d5db !important;
+}
+
+.custom-input.ant-picker-focused {
+  border-color: #9333ea !important;
+  box-shadow: 0 0 0 4px rgba(147, 51, 234, 0.1) !important;
+}
+
+.custom-input.ant-picker-status-error {
+  border-color: #ef4444 !important;
+  animation: shake 0.3s ease;
+}
+
+/* Custom Submit Button */
+.custom-submit-button {
+  height: 56px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  font-size: 18px !important;
+  background: linear-gradient(to right, #9333ea, #4f46e5) !important;
+  border: none !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.custom-submit-button:hover {
+  background: linear-gradient(to right, #7e22ce, #4338ca) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1) !important;
+  transform: scale(1.02) !important;
+}
+
+.custom-submit-button:active {
+  transform: scale(0.98) !important;
+}
+
+.custom-submit-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #4f46e5, #9333ea);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.custom-submit-button:hover::before {
+  opacity: 1;
+}
+
+/* Form Item Label Transition */
+.ant-form-item-label > label {
+  transition: color 0.3s;
+}
+
+.ant-form-item:focus-within .ant-form-item-label > label {
+  color: #9333ea !important;
+}
+
+/* Error Message Styles */
+.ant-form-item-explain-error {
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  font-size: 14px !important;
+  color: #dc2626 !important;
+  margin-top: 4px !important;
+  animation: fade-in 0.3s ease forwards;
+}
+
+/* Group Focus Within Effect */
+.group:focus-within .ant-form-item-label > label {
+  color: #9333ea !important;
+}
+
+/* Dropdown Menu Styles */
+.ant-select-dropdown {
+  border-radius: 8px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.ant-select-item-option-selected {
+  background-color: #f3e8ff !important;
+}
+
+.ant-select-item-option-active {
+  background-color: #faf5ff !important;
+}
+
+/* DatePicker Dropdown */
+.ant-picker-dropdown {
+  border-radius: 8px !important;
+}
+
+.ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: #9333ea !important;
+}
+
+.ant-picker-cell-in-view.ant-picker-cell-today .ant-picker-cell-inner::before {
+  border-color: #9333ea !important;
+}
+
+/* Remove Antd default focus ring for cleaner look */
+.ant-input:focus,
+.ant-select-selector:focus,
+.ant-picker:focus {
+  outline: none !important;
+}
+
+/* Reduce Form Item Margin */
+.ant-form-item {
+  margin-bottom: 12px !important;
+}
+
+.ant-form-item-label {
+  padding-bottom: 6px !important;
+}
+
+/* Adjust grid gaps */
+.gap-4 {
+  gap: 1rem !important;
+}

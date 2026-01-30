@@ -1,0 +1,524 @@
+/* ========================================
+   Custom Drawer Override Styles
+   ======================================== */
+
+.ui-drawer {}
+.ui-drawer-right {}
+.ui-drawer-left {}
+.ui-drawer-top {}
+.ui-drawer-bottom {}
+.ui-drawer-default {}
+.ui-drawer-large {}
+.ui-drawer-header {}
+.ui-drawer-body {}
+.ui-drawer-footer {}
+
+/* Custom Action Button */
+.ui-drawer-action-btn {
+  padding: 4px;
+}
+
+/* Custom Footer Actions */
+.ui-drawer-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ========================================
+   Ant Design Drawer Component Overrides
+   All available Ant Design Drawer classes
+   ======================================== */
+
+/* Base Drawer Container */
+.ant-drawer {}
+
+/* Drawer Mask/Backdrop */
+.ant-drawer-mask {}
+.ant-drawer-mask-hidden {}
+
+/* Drawer Content Wrapper */
+.ant-drawer-content-wrapper {}
+
+/* Drawer Content */
+.ant-drawer-content {}
+
+/* Drawer Wrapper (inner container) */
+.ant-drawer-wrapper-body {}
+
+/* ========================================
+   Drawer Header
+   ======================================== */
+
+/* Header Container */
+.ant-drawer-header {}
+.ant-drawer-header-no-title {}
+
+/* Header Title Wrapper */
+.ant-drawer-header-title {}
+
+/* Title */
+.ant-drawer-title {}
+
+/* Close Button */
+.ant-drawer-close {}
+.ant-drawer-close:hover {}
+.ant-drawer-close:focus {}
+.ant-drawer-close:active {}
+.ant-drawer-close .anticon {}
+
+/* Extra Content */
+.ant-drawer-extra {}
+
+/* ========================================
+   Drawer Body
+   ======================================== */
+
+/* Body Container */
+.ant-drawer-body {}
+
+/* ========================================
+   Drawer Footer
+   ======================================== */
+
+/* Footer Container */
+.ant-drawer-footer {}
+
+/* ========================================
+   Drawer Placements
+   ======================================== */
+
+/* Left Placement */
+.ant-drawer-left {}
+.ant-drawer-left .ant-drawer-content-wrapper {}
+.ant-drawer-left .ant-drawer-content {}
+
+/* Right Placement */
+.ant-drawer-right {}
+.ant-drawer-right .ant-drawer-content-wrapper {}
+.ant-drawer-right .ant-drawer-content {}
+
+/* Top Placement */
+.ant-drawer-top {}
+.ant-drawer-top .ant-drawer-content-wrapper {}
+.ant-drawer-top .ant-drawer-content {}
+
+/* Bottom Placement */
+.ant-drawer-bottom {}
+.ant-drawer-bottom .ant-drawer-content-wrapper {}
+.ant-drawer-bottom .ant-drawer-content {}
+
+/* ========================================
+   Drawer Open/Closed States
+   ======================================== */
+
+/* Open State */
+.ant-drawer-open {}
+.ant-drawer-open .ant-drawer-mask {}
+.ant-drawer-open .ant-drawer-content-wrapper {}
+
+/* ========================================
+   Drawer Animations
+   ======================================== */
+
+/* Mask Fade Animation */
+.ant-drawer-mask-motion-enter {}
+.ant-drawer-mask-motion-enter-active {}
+.ant-drawer-mask-motion-leave {}
+.ant-drawer-mask-motion-leave-active {}
+
+/* Panel Slide Animation - Left */
+.ant-drawer-panel-motion-left-enter {}
+.ant-drawer-panel-motion-left-enter-active {}
+.ant-drawer-panel-motion-left-leave {}
+.ant-drawer-panel-motion-left-leave-active {}
+
+/* Panel Slide Animation - Right */
+.ant-drawer-panel-motion-right-enter {}
+.ant-drawer-panel-motion-right-enter-active {}
+.ant-drawer-panel-motion-right-leave {}
+.ant-drawer-panel-motion-right-leave-active {}
+
+/* Panel Slide Animation - Top */
+.ant-drawer-panel-motion-top-enter {}
+.ant-drawer-panel-motion-top-enter-active {}
+.ant-drawer-panel-motion-top-leave {}
+.ant-drawer-panel-motion-top-leave-active {}
+
+/* Panel Slide Animation - Bottom */
+.ant-drawer-panel-motion-bottom-enter {}
+.ant-drawer-panel-motion-bottom-enter-active {}
+.ant-drawer-panel-motion-bottom-leave {}
+.ant-drawer-panel-motion-bottom-leave-active {}
+
+/* ========================================
+   Drawer Inline Mode
+   ======================================== */
+
+/* Inline Drawer (no mask, relative positioning) */
+.ant-drawer-inline {}
+.ant-drawer-inline .ant-drawer-mask {}
+.ant-drawer-inline .ant-drawer-content-wrapper {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-drawer-rtl {}
+.ant-drawer-rtl .ant-drawer-close {}
+.ant-drawer-rtl .ant-drawer-header {}
+.ant-drawer-rtl .ant-drawer-header-title {}
+.ant-drawer-rtl .ant-drawer-footer {}
+
+/* RTL Placements (reversed) */
+.ant-drawer-rtl.ant-drawer-left {}
+.ant-drawer-rtl.ant-drawer-right {}
+
+/* ========================================
+   Focus Visible (Keyboard Navigation)
+   ======================================== */
+
+.ant-drawer-close:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+/* ========================================
+   Drawer Sizes
+   ======================================== */
+
+/* Default Size */
+.ant-drawer-default {}
+
+/* Large Size */
+.ant-drawer-large {}
+.ant-drawer-large .ant-drawer-content-wrapper {}
+
+/* ========================================
+   Drawer with Form
+   ======================================== */
+
+/* Form in Drawer Body */
+.ant-drawer-body .ant-form {}
+.ant-drawer-body .ant-form-item {}
+
+/* ========================================
+   Drawer with Tabs
+   ======================================== */
+
+/* Tabs in Drawer */
+.ant-drawer-body .ant-tabs {}
+.ant-drawer-body .ant-tabs-nav {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-drawer-content-wrapper {
+    max-width: 100vw !important;
+  }
+  
+  .ant-drawer-right .ant-drawer-content-wrapper,
+  .ant-drawer-left .ant-drawer-content-wrapper {
+    width: 85vw !important;
+  }
+  
+  .ant-drawer-top .ant-drawer-content-wrapper,
+  .ant-drawer-bottom .ant-drawer-content-wrapper {
+    height: 85vh !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-drawer-right .ant-drawer-content-wrapper,
+  .ant-drawer-left .ant-drawer-content-wrapper {
+    width: 100vw !important;
+  }
+  
+  .ant-drawer-top .ant-drawer-content-wrapper,
+  .ant-drawer-bottom .ant-drawer-content-wrapper {
+    height: 90vh !important;
+  }
+  
+  .ant-drawer-header {
+    padding: 12px;
+  }
+  
+  .ant-drawer-body {
+    padding: 12px;
+  }
+  
+  .ant-drawer-footer {
+    padding: 12px;
+  }
+  
+  .ant-drawer-title {
+    font-size: 16px;
+  }
+  
+  /* Stack footer buttons vertically on mobile */
+  .ui-drawer-footer-actions {
+    flex-direction: column-reverse;
+  }
+  
+  .ui-drawer-footer-actions .ant-btn {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-drawer-mask {}
+.dark .ant-drawer-content {}
+.dark .ant-drawer-header {}
+.dark .ant-drawer-body {}
+.dark .ant-drawer-footer {}
+.dark .ant-drawer-close {}
+.dark .ant-drawer-close:hover {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-drawer-mask {
+    display: none;
+  }
+  
+  .ant-drawer {
+    position: relative !important;
+  }
+  
+  .ant-drawer-content-wrapper {
+    position: relative !important;
+    transform: none !important;
+  }
+  
+  .ant-drawer-close {
+    display: none;
+  }
+  
+  .ant-drawer-footer {
+    display: none;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-drawer-mask,
+  .ant-drawer-content-wrapper,
+  .ant-drawer-mask-motion-enter,
+  .ant-drawer-mask-motion-enter-active,
+  .ant-drawer-mask-motion-leave,
+  .ant-drawer-mask-motion-leave-active,
+  .ant-drawer-panel-motion-left-enter,
+  .ant-drawer-panel-motion-left-enter-active,
+  .ant-drawer-panel-motion-left-leave,
+  .ant-drawer-panel-motion-left-leave-active,
+  .ant-drawer-panel-motion-right-enter,
+  .ant-drawer-panel-motion-right-enter-active,
+  .ant-drawer-panel-motion-right-leave,
+  .ant-drawer-panel-motion-right-leave-active,
+  .ant-drawer-panel-motion-top-enter,
+  .ant-drawer-panel-motion-top-enter-active,
+  .ant-drawer-panel-motion-top-leave,
+  .ant-drawer-panel-motion-top-leave-active,
+  .ant-drawer-panel-motion-bottom-enter,
+  .ant-drawer-panel-motion-bottom-enter-active,
+  .ant-drawer-panel-motion-bottom-leave,
+  .ant-drawer-panel-motion-bottom-leave-active {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-drawer-content {
+    border: 2px solid currentColor;
+  }
+  
+  .ant-drawer-header {
+    border-bottom-width: 2px;
+  }
+  
+  .ant-drawer-footer {
+    border-top-width: 2px;
+  }
+}
+
+/* Screen Reader Announcements */
+.ant-drawer[role="dialog"][aria-modal="true"] {
+  /* Ensure proper ARIA attributes */
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Drawer with Shadow */
+.ant-drawer-shadow .ant-drawer-content {
+  box-shadow: -4px 0 16px rgba(0, 0, 0, 0.15);
+}
+
+.ant-drawer-left.ant-drawer-shadow .ant-drawer-content {
+  box-shadow: 4px 0 16px rgba(0, 0, 0, 0.15);
+}
+
+.ant-drawer-top.ant-drawer-shadow .ant-drawer-content {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.ant-drawer-bottom.ant-drawer-shadow .ant-drawer-content {
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Borderless Drawer */
+.ant-drawer-borderless .ant-drawer-header,
+.ant-drawer-borderless .ant-drawer-footer {
+  border: none;
+}
+
+/* Drawer with Backdrop Blur */
+.ant-drawer-blur .ant-drawer-mask {
+  backdrop-filter: blur(4px);
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Compact Drawer */
+.ant-drawer-compact .ant-drawer-header {
+  padding: 12px 16px;
+}
+
+.ant-drawer-compact .ant-drawer-body {
+  padding: 12px 16px;
+}
+
+.ant-drawer-compact .ant-drawer-footer {
+  padding: 12px 16px;
+}
+
+/* Full Height/Width Drawer */
+.ant-drawer-full-height.ant-drawer-right .ant-drawer-content-wrapper,
+.ant-drawer-full-height.ant-drawer-left .ant-drawer-content-wrapper {
+  height: 100vh !important;
+}
+
+.ant-drawer-full-width.ant-drawer-top .ant-drawer-content-wrapper,
+.ant-drawer-full-width.ant-drawer-bottom .ant-drawer-content-wrapper {
+  width: 100vw !important;
+}
+
+/* Drawer with Custom Width/Height */
+.ant-drawer-xs.ant-drawer-right .ant-drawer-content-wrapper,
+.ant-drawer-xs.ant-drawer-left .ant-drawer-content-wrapper {
+  width: 256px !important;
+}
+
+.ant-drawer-sm.ant-drawer-right .ant-drawer-content-wrapper,
+.ant-drawer-sm.ant-drawer-left .ant-drawer-content-wrapper {
+  width: 378px !important;
+}
+
+.ant-drawer-md.ant-drawer-right .ant-drawer-content-wrapper,
+.ant-drawer-md.ant-drawer-left .ant-drawer-content-wrapper {
+  width: 520px !important;
+}
+
+.ant-drawer-lg.ant-drawer-right .ant-drawer-content-wrapper,
+.ant-drawer-lg.ant-drawer-left .ant-drawer-content-wrapper {
+  width: 736px !important;
+}
+
+.ant-drawer-xl.ant-drawer-right .ant-drawer-content-wrapper,
+.ant-drawer-xl.ant-drawer-left .ant-drawer-content-wrapper {
+  width: 920px !important;
+}
+
+/* Drawer with Gradient Header */
+.ant-drawer-gradient-header .ant-drawer-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.ant-drawer-gradient-header .ant-drawer-title {
+  color: #fff;
+}
+
+.ant-drawer-gradient-header .ant-drawer-close {
+  color: #fff;
+}
+
+.ant-drawer-gradient-header .ant-drawer-close:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Drawer with Sticky Footer */
+.ant-drawer-sticky-footer .ant-drawer-wrapper-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.ant-drawer-sticky-footer .ant-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.ant-drawer-sticky-footer .ant-drawer-footer {
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  z-index: 1;
+}
+
+/* Drawer Divider */
+.ant-drawer-divider {
+  margin: 16px 0;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* Drawer Section */
+.ant-drawer-section {
+  padding: 16px 0;
+}
+
+.ant-drawer-section:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Drawer with Loading State */
+.ant-drawer-loading .ant-drawer-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+/* Multi-level Drawer Support */
+.ant-drawer-multi .ant-drawer-mask {
+  opacity: 0.5;
+}
+
+.ant-drawer-multi + .ant-drawer-multi .ant-drawer-mask {
+  opacity: 0.3;
+}
+
+/* Drawer with Custom Close Button Position */
+.ant-drawer-close-top-left .ant-drawer-close {
+  left: 16px;
+  right: auto;
+}
+
+.ant-drawer-close-bottom-right .ant-drawer-close {
+  top: auto;
+  bottom: 16px;
+}

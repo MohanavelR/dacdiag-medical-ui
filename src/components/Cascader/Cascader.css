@@ -1,0 +1,39 @@
+/* Cascader Override Styles */
+.ui-cascader {}
+.ui-cascader-dropdown {}
+.ui-cascader-large {}
+.ui-cascader-middle {}
+.ui-cascader-small {}
+.ui-cascader-error {}
+.ui-cascader-warning {}
+.ui-cascader-disabled {}
+
+/* Ant Design Cascader Overrides */
+.ant-cascader {}
+.ant-cascader:hover {}
+.ant-cascader-focused {}
+.ant-cascader-disabled {}
+.ant-cascader-selector {}
+.ant-cascader-selection-item {}
+.ant-cascader-selection-placeholder {}
+.ant-cascader-arrow {}
+.ant-cascader-clear {}
+.ant-cascader-multiple {}
+.ant-cascader-multiple .ant-cascader-selection-item {}
+.ant-cascader-status-error {}
+.ant-cascader-status-warning {}
+
+/* Cascader Dropdown */
+.ant-cascader-dropdown {}
+.ant-cascader-menus {}
+.ant-cascader-menu {}
+.ant-cascader-menu-item {}
+.ant-cascader-menu-item:hover {}
+.ant-cascader-menu-item-active {}
+.ant-cascader-menu-item-selected {}
+.ant-cascader-menu-item-disabled {}
+.ant-cascader-menu-item-expand {}
+.ant-cascader-menu-item-expand-icon {}
+.ant-cascader-menu-item-content {}
+.ant-cascader-menu-item-checkbox {}
+.ant-cascader-menu-empty {}

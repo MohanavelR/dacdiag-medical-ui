@@ -1,0 +1,432 @@
+/* ========================================
+   Custom Button Override Styles
+   ======================================== */
+
+.ui-btn {}
+.ui-btn-primary {}
+.ui-btn-default {}
+.ui-btn-dashed {}
+.ui-btn-text {}
+.ui-btn-link {}
+.ui-btn-large {}
+.ui-btn-middle {}
+.ui-btn-small {}
+.ui-btn-danger {}
+.ui-btn-ghost {}
+.ui-btn-disabled {}
+
+/* ========================================
+   Ant Design Button Component Overrides
+   All available Ant Design Button classes
+   ======================================== */
+
+/* Base Button */
+.ant-btn {}
+.ant-btn:hover {}
+.ant-btn:focus {}
+.ant-btn:active {}
+
+/* Button Types */
+.ant-btn-primary {}
+.ant-btn-primary:hover {}
+.ant-btn-primary:focus {}
+.ant-btn-primary:active {}
+
+.ant-btn-default {}
+.ant-btn-default:hover {}
+.ant-btn-default:focus {}
+.ant-btn-default:active {}
+
+.ant-btn-dashed {}
+.ant-btn-dashed:hover {}
+.ant-btn-dashed:focus {}
+.ant-btn-dashed:active {}
+
+.ant-btn-text {}
+.ant-btn-text:hover {}
+.ant-btn-text:focus {}
+.ant-btn-text:active {}
+
+.ant-btn-link {}
+.ant-btn-link:hover {}
+.ant-btn-link:focus {}
+.ant-btn-link:active {}
+
+/* Dangerous Button */
+.ant-btn-dangerous {}
+.ant-btn-dangerous:hover {}
+.ant-btn-dangerous:focus {}
+.ant-btn-dangerous:active {}
+
+/* Dangerous Primary */
+.ant-btn-primary.ant-btn-dangerous {}
+.ant-btn-primary.ant-btn-dangerous:hover {}
+.ant-btn-primary.ant-btn-dangerous:focus {}
+.ant-btn-primary.ant-btn-dangerous:active {}
+
+/* Dangerous Default */
+.ant-btn-default.ant-btn-dangerous {}
+.ant-btn-default.ant-btn-dangerous:hover {}
+
+/* Dangerous Dashed */
+.ant-btn-dashed.ant-btn-dangerous {}
+.ant-btn-dashed.ant-btn-dangerous:hover {}
+
+/* Dangerous Text */
+.ant-btn-text.ant-btn-dangerous {}
+.ant-btn-text.ant-btn-dangerous:hover {}
+
+/* Dangerous Link */
+.ant-btn-link.ant-btn-dangerous {}
+.ant-btn-link.ant-btn-dangerous:hover {}
+
+/* Button Sizes */
+.ant-btn-lg {}
+.ant-btn-sm {}
+
+/* Button Shapes */
+.ant-btn-circle {}
+.ant-btn-round {}
+
+/* Button States */
+.ant-btn-icon-only {}
+.ant-btn-loading {}
+.ant-btn-block {}
+.ant-btn[disabled] {}
+.ant-btn[disabled]:hover {}
+.ant-btn[disabled]:focus {}
+.ant-btn[disabled]:active {}
+
+/* Ghost Button */
+.ant-btn-ghost {}
+.ant-btn-ghost:hover {}
+.ant-btn-ghost:focus {}
+.ant-btn-ghost:active {}
+
+/* Ghost Primary */
+.ant-btn-primary.ant-btn-ghost {}
+.ant-btn-primary.ant-btn-ghost:hover {}
+
+/* Ghost Default */
+.ant-btn-default.ant-btn-ghost {}
+.ant-btn-default.ant-btn-ghost:hover {}
+
+/* Ghost Dashed */
+.ant-btn-dashed.ant-btn-ghost {}
+.ant-btn-dashed.ant-btn-ghost:hover {}
+
+/* Ghost Dangerous */
+.ant-btn-dangerous.ant-btn-ghost {}
+.ant-btn-dangerous.ant-btn-ghost:hover {}
+
+/* ========================================
+   Button Content & Icon
+   ======================================== */
+
+/* Button Icon */
+.ant-btn > .anticon {}
+.ant-btn > .anticon + span {}
+.ant-btn > span + .anticon {}
+
+/* Loading Icon */
+.ant-btn-loading-icon {}
+.ant-btn-loading-icon .anticon {}
+
+/* Icon Only Button */
+.ant-btn-icon-only > .anticon {}
+
+/* Button with Two Chinese Characters */
+.ant-btn-two-chinese-chars {}
+
+/* ========================================
+   Button Group
+   ======================================== */
+
+/* Button Group Container */
+.ant-btn-group {}
+
+/* Buttons in Group */
+.ant-btn-group .ant-btn {}
+.ant-btn-group .ant-btn:not(:first-child) {}
+.ant-btn-group .ant-btn:not(:last-child) {}
+.ant-btn-group .ant-btn:first-child {}
+.ant-btn-group .ant-btn:last-child {}
+
+/* Large Button Group */
+.ant-btn-group-lg {}
+.ant-btn-group-lg .ant-btn {}
+
+/* Small Button Group */
+.ant-btn-group-sm {}
+.ant-btn-group-sm .ant-btn {}
+
+/* Button Group with Dropdown */
+.ant-btn-group > .ant-dropdown-trigger {}
+
+/* ========================================
+   Button Size & Shape Combinations
+   ======================================== */
+
+/* Large Circle */
+.ant-btn-lg.ant-btn-circle {}
+
+/* Large Round */
+.ant-btn-lg.ant-btn-round {}
+
+/* Small Circle */
+.ant-btn-sm.ant-btn-circle {}
+
+/* Small Round */
+.ant-btn-sm.ant-btn-round {}
+
+/* Large Icon Only */
+.ant-btn-lg.ant-btn-icon-only {}
+
+/* Small Icon Only */
+.ant-btn-sm.ant-btn-icon-only {}
+
+/* ========================================
+   Button Background Ghost Combinations
+   ======================================== */
+
+/* Ghost Circle */
+.ant-btn-ghost.ant-btn-circle {}
+
+/* Ghost Round */
+.ant-btn-ghost.ant-btn-round {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-btn-rtl {}
+.ant-btn-rtl.ant-btn > .anticon + span {}
+.ant-btn-rtl.ant-btn > span + .anticon {}
+.ant-btn-group-rtl {}
+
+/* ========================================
+   Button Compact Mode
+   ======================================== */
+
+.ant-btn-compact-item {}
+.ant-btn-compact-first-item {}
+.ant-btn-compact-last-item {}
+.ant-btn-compact-item:not(.ant-btn-compact-last-item) {}
+
+/* ========================================
+   Focus Visible (Keyboard Navigation)
+   ======================================== */
+
+.ant-btn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* ========================================
+   Button in Different Contexts
+   ======================================== */
+
+/* Button in Modal */
+.ant-modal-footer .ant-btn {}
+.ant-modal-footer .ant-btn + .ant-btn {}
+
+/* Button in Popconfirm */
+.ant-popover-buttons .ant-btn {}
+.ant-popover-buttons .ant-btn + .ant-btn {}
+
+/* Button in Card */
+.ant-card-actions .ant-btn {}
+
+/* Button in Drawer */
+.ant-drawer-footer .ant-btn {}
+
+/* Button in Form Item */
+.ant-form-item-control .ant-btn {}
+
+/* Button in Space */
+.ant-space-item .ant-btn {}
+
+/* Button in Dropdown */
+.ant-dropdown-menu-item .ant-btn {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-btn {}
+  .ant-btn-lg {}
+  .ant-btn-sm {}
+  .ant-btn-block {}
+  .ant-btn-group {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-btn {
+    font-size: 14px;
+    padding: 4px 12px;
+  }
+  
+  .ant-btn-lg {
+    font-size: 16px;
+    padding: 6px 16px;
+  }
+  
+  .ant-btn-sm {
+    font-size: 12px;
+    padding: 2px 8px;
+  }
+  
+  /* Make all buttons block on mobile (optional utility) */
+  .ant-btn-mobile-block {
+    display: block;
+    width: 100%;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-btn {}
+.dark .ant-btn-primary {}
+.dark .ant-btn-default {}
+.dark .ant-btn-dashed {}
+.dark .ant-btn-text {}
+.dark .ant-btn-link {}
+.dark .ant-btn-ghost {}
+.dark .ant-btn-dangerous {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-btn {
+    border: 1px solid #000;
+    background: transparent !important;
+    color: #000 !important;
+  }
+  
+  .ant-btn[disabled] {
+    opacity: 0.5;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-btn,
+  .ant-btn-loading-icon,
+  .ant-btn::before,
+  .ant-btn::after {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-btn {
+    border-width: 2px;
+  }
+  
+  .ant-btn:focus {
+    outline: 3px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Gradient Button */
+.ant-btn-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: #fff;
+}
+
+.ant-btn-gradient:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+/* Shadow Button */
+.ant-btn-shadow {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ant-btn-shadow:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Glow Effect */
+.ant-btn-glow {
+  box-shadow: 0 0 20px currentColor;
+}
+
+/* Pulse Animation */
+.ant-btn-pulse {
+  animation: btnPulse 2s ease-in-out infinite;
+}
+
+@keyframes btnPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0.7);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(24, 144, 255, 0);
+  }
+}
+
+/* Shake Animation (for validation errors) */
+.ant-btn-shake {
+  animation: btnShake 0.5s ease-in-out;
+}
+
+@keyframes btnShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+/* Outline Variant (custom) */
+.ant-btn-outline {
+  background: transparent;
+  border: 2px solid currentColor;
+}
+
+.ant-btn-outline:hover {
+  background: currentColor;
+  color: #fff;
+}
+
+/* Icon Button with Badge */
+.ant-btn-icon-only .ant-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+/* Loading Spinner Color Customization */
+.ant-btn-primary .ant-btn-loading-icon {
+  color: #fff;
+}
+
+.ant-btn-default .ant-btn-loading-icon {
+  color: #1890ff;
+}
+
+/* Disabled State Customization */
+.ant-btn[disabled].ant-btn-text,
+.ant-btn[disabled].ant-btn-link {
+  background: transparent;
+}

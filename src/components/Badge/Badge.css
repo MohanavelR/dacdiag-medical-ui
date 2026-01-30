@@ -1,0 +1,30 @@
+/* Badge Override Styles */
+.ui-badge {}
+.ui-badge-success {}
+.ui-badge-processing {}
+.ui-badge-default {}
+.ui-badge-error {}
+.ui-badge-warning {}
+.ui-badge-small {}
+
+/* Ant Design Badge Overrides */
+.ant-badge {}
+.ant-badge-count {}
+.ant-badge-dot {}
+.ant-badge-status {}
+.ant-badge-status-dot {}
+.ant-badge-status-text {}
+.ant-badge-status-success {}
+.ant-badge-status-processing {}
+.ant-badge-status-default {}
+.ant-badge-status-error {}
+.ant-badge-status-warning {}
+.ant-badge-multiple-words {}
+.ant-badge-not-a-wrapper {}
+
+/* Badge Ribbon */
+.ant-ribbon {}
+.ant-ribbon-text {}
+.ant-ribbon-corner {}
+.ant-ribbon-placement-start {}
+.ant-ribbon-placement-end {}

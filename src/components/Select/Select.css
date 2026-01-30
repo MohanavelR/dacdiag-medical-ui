@@ -1,0 +1,48 @@
+/* Select Override Styles */
+.ui-select {}
+.ui-select-dropdown {}
+.ui-select-large {}
+.ui-select-middle {}
+.ui-select-small {}
+.ui-select-multiple {}
+.ui-select-tags {}
+.ui-select-error {}
+.ui-select-warning {}
+.ui-select-disabled {}
+
+/* Ant Design Select Overrides */
+.ant-select {}
+.ant-select:hover {}
+.ant-select-focused {}
+.ant-select-disabled {}
+.ant-select-disabled:hover {}
+.ant-select-selector {}
+.ant-select-selector:hover {}
+.ant-select-focused .ant-select-selector {}
+.ant-select-selection-item {}
+.ant-select-selection-placeholder {}
+.ant-select-selection-search {}
+.ant-select-selection-search-input {}
+.ant-select-arrow {}
+.ant-select-clear {}
+.ant-select-clear:hover {}
+.ant-select-lg {}
+.ant-select-sm {}
+.ant-select-multiple {}
+.ant-select-multiple .ant-select-selector {}
+.ant-select-multiple .ant-select-selection-item {}
+.ant-select-multiple .ant-select-selection-item-remove {}
+.ant-select-status-error {}
+.ant-select-status-warning {}
+
+/* Select Dropdown */
+.ant-select-dropdown {}
+.ant-select-dropdown-hidden {}
+.ant-select-item {}
+.ant-select-item-option {}
+.ant-select-item-option:hover {}
+.ant-select-item-option-active {}
+.ant-select-item-option-selected {}
+.ant-select-item-option-disabled {}
+.ant-select-item-group {}
+.ant-select-item-empty {}

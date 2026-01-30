@@ -1,0 +1,59 @@
+/* Steps Override Styles */
+.ui-steps {}
+.ui-steps-horizontal {}
+.ui-steps-vertical {}
+.ui-steps-default {}
+.ui-steps-small {}
+.ui-steps-navigation {}
+.ui-steps-inline {}
+
+/* Ant Design Steps Overrides */
+.ant-steps {}
+.ant-steps-item {}
+.ant-steps-item-container {}
+.ant-steps-item-icon {}
+.ant-steps-item-icon .ant-steps-icon {}
+.ant-steps-item-content {}
+.ant-steps-item-title {}
+.ant-steps-item-title::after {}
+.ant-steps-item-subtitle {}
+.ant-steps-item-description {}
+.ant-steps-item-tail {}
+.ant-steps-item-tail::after {}
+.ant-steps-item-wait {}
+.ant-steps-item-wait .ant-steps-item-icon {}
+.ant-steps-item-wait .ant-steps-item-title {}
+.ant-steps-item-process {}
+.ant-steps-item-process .ant-steps-item-icon {}
+.ant-steps-item-process .ant-steps-item-title {}
+.ant-steps-item-finish {}
+.ant-steps-item-finish .ant-steps-item-icon {}
+.ant-steps-item-finish .ant-steps-item-title {}
+.ant-steps-item-finish .ant-steps-item-tail::after {}
+.ant-steps-item-error {}
+.ant-steps-item-error .ant-steps-item-icon {}
+.ant-steps-item-error .ant-steps-item-title {}
+
+/* Steps Direction */
+.ant-steps-horizontal {}
+.ant-steps-horizontal:not(.ant-steps-label-vertical) .ant-steps-item {}
+.ant-steps-vertical {}
+.ant-steps-vertical .ant-steps-item {}
+.ant-steps-vertical .ant-steps-item-tail {}
+
+/* Steps Size */
+.ant-steps-small {}
+.ant-steps-small .ant-steps-item-icon {}
+.ant-steps-small .ant-steps-item-title {}
+
+/* Steps Types */
+.ant-steps-navigation {}
+.ant-steps-navigation .ant-steps-item {}
+.ant-steps-navigation .ant-steps-item::after {}
+.ant-steps-inline {}
+.ant-steps-inline .ant-steps-item {}
+
+/* Progress Dot */
+.ant-steps-dot {}
+.ant-steps-dot .ant-steps-item-icon {}
+.ant-steps-dot .ant-steps-item-tail {}

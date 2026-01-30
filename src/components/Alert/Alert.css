@@ -1,0 +1,23 @@
+/* Alert Override Styles */
+.ui-alert {}
+.ui-alert-success {}
+.ui-alert-info {}
+.ui-alert-warning {}
+.ui-alert-error {}
+.ui-alert-banner {}
+
+/* Ant Design Alert Overrides */
+.ant-alert {}
+.ant-alert-success {}
+.ant-alert-info {}
+.ant-alert-warning {}
+.ant-alert-error {}
+.ant-alert-with-description {}
+.ant-alert-icon {}
+.ant-alert-message {}
+.ant-alert-description {}
+.ant-alert-close-icon {}
+.ant-alert-close-icon:hover {}
+.ant-alert-action {}
+.ant-alert-banner {}
+

@@ -1,0 +1,59 @@
+/* Tabs Override Styles */
+.ui-tabs {}
+.ui-tabs-line {}
+.ui-tabs-card {}
+.ui-tabs-editable-card {}
+.ui-tabs-large {}
+.ui-tabs-middle {}
+.ui-tabs-small {}
+.ui-tabs-top {}
+.ui-tabs-right {}
+.ui-tabs-bottom {}
+.ui-tabs-left {}
+
+/* Ant Design Tabs Overrides */
+.ant-tabs {}
+.ant-tabs-nav {}
+.ant-tabs-nav::before {}
+.ant-tabs-nav-wrap {}
+.ant-tabs-nav-list {}
+.ant-tabs-tab {}
+.ant-tabs-tab:hover {}
+.ant-tabs-tab-active {}
+.ant-tabs-tab-active .ant-tabs-tab-btn {}
+.ant-tabs-tab-disabled {}
+.ant-tabs-tab-btn {}
+.ant-tabs-tab-btn:focus {}
+.ant-tabs-tab-remove {}
+.ant-tabs-tab-remove:hover {}
+.ant-tabs-ink-bar {}
+.ant-tabs-extra-content {}
+.ant-tabs-content {}
+.ant-tabs-content-holder {}
+.ant-tabs-tabpane {}
+
+/* Tab Types */
+.ant-tabs-card {}
+.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab {}
+.ant-tabs-card > .ant-tabs-nav .ant-tabs-tab-active {}
+.ant-tabs-editable-card {}
+.ant-tabs-editable-card .ant-tabs-nav-add {}
+.ant-tabs-editable-card .ant-tabs-nav-add:hover {}
+
+/* Tab Positions */
+.ant-tabs-left {}
+.ant-tabs-left > .ant-tabs-nav {}
+.ant-tabs-right {}
+.ant-tabs-right > .ant-tabs-nav {}
+.ant-tabs-bottom {}
+.ant-tabs-bottom > .ant-tabs-nav {}
+
+/* Tab Sizes */
+.ant-tabs-large {}
+.ant-tabs-large > .ant-tabs-nav .ant-tabs-tab {}
+.ant-tabs-small {}
+.ant-tabs-small > .ant-tabs-nav .ant-tabs-tab {}
+
+/* Centered */
+.ant-tabs-centered {}
+.ant-tabs-centered > .ant-tabs-nav .ant-tabs-nav-wrap {}

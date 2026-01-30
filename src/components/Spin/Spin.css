@@ -1,0 +1,24 @@
+/* Spin Override Styles */
+.ui-spin {}
+.ui-spin-small {}
+.ui-spin-default {}
+.ui-spin-large {}
+.ui-spin-wrapper {}
+
+/* Ant Design Spin Overrides */
+.ant-spin {}
+.ant-spin-spinning {}
+.ant-spin-dot {}
+.ant-spin-dot-item {}
+.ant-spin-dot-spin {}
+.ant-spin-sm {}
+.ant-spin-sm .ant-spin-dot {}
+.ant-spin-lg {}
+.ant-spin-lg .ant-spin-dot {}
+.ant-spin-text {}
+.ant-spin-tip {}
+.ant-spin-nested-loading {}
+.ant-spin-nested-loading > div > .ant-spin {}
+.ant-spin-container {}
+.ant-spin-blur {}
+.ant-spin-blur::after {}

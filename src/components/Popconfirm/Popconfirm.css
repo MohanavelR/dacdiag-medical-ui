@@ -1,0 +1,15 @@
+/* Popconfirm Override Styles */
+.ui-popconfirm {}
+.ui-popconfirm-overlay {}
+
+/* Ant Design Popconfirm Overrides */
+.ant-popconfirm {}
+.ant-popconfirm-inner {}
+.ant-popconfirm-inner-content {}
+.ant-popconfirm-message {}
+.ant-popconfirm-message-icon {}
+.ant-popconfirm-message-title {}
+.ant-popconfirm-description {}
+.ant-popconfirm-buttons {}
+.ant-popconfirm-buttons .ant-btn {}
+.ant-popconfirm-buttons .ant-btn + .ant-btn {}

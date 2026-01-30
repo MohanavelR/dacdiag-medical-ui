@@ -1,0 +1,437 @@
+/* ========================================
+   Custom Cascader Override Styles
+   ======================================== */
+
+.ui-cascader {}
+.ui-cascader-dropdown {}
+.ui-cascader-large {}
+.ui-cascader-middle {}
+.ui-cascader-small {}
+.ui-cascader-error {}
+.ui-cascader-warning {}
+.ui-cascader-disabled {}
+
+/* ========================================
+   Ant Design Cascader Component Overrides
+   All available Ant Design Cascader classes
+   ======================================== */
+
+/* Base Cascader */
+.ant-cascader {}
+.ant-cascader:hover {}
+.ant-cascader:focus {}
+.ant-cascader:active {}
+
+/* Cascader States */
+.ant-cascader-focused {}
+.ant-cascader-disabled {}
+.ant-cascader-disabled:hover {}
+
+/* Cascader Selector */
+.ant-cascader-selector {}
+.ant-cascader-selector:hover {}
+
+/* Cascader Selection */
+.ant-cascader-selection-item {}
+.ant-cascader-selection-overflow {}
+.ant-cascader-selection-overflow-item {}
+.ant-cascader-selection-search {}
+.ant-cascader-selection-search-input {}
+.ant-cascader-selection-search-mirror {}
+.ant-cascader-selection-placeholder {}
+
+/* Cascader Icons */
+.ant-cascader-arrow {}
+.ant-cascader-arrow .anticon {}
+.ant-cascader-clear {}
+.ant-cascader-clear:hover {}
+.ant-cascader-clear .anticon {}
+
+/* Cascader Suffix */
+.ant-cascader-suffix {}
+
+/* Multiple Cascader */
+.ant-cascader-multiple {}
+.ant-cascader-multiple .ant-cascader-selector {}
+.ant-cascader-multiple .ant-cascader-selection-item {}
+.ant-cascader-multiple .ant-cascader-selection-item-remove {}
+.ant-cascader-multiple .ant-cascader-selection-item-remove:hover {}
+
+/* Cascader Status */
+.ant-cascader-status-error {}
+.ant-cascader-status-error:hover {}
+.ant-cascader-status-error.ant-cascader-focused {}
+
+.ant-cascader-status-warning {}
+.ant-cascader-status-warning:hover {}
+.ant-cascader-status-warning.ant-cascader-focused {}
+
+/* Cascader Sizes */
+.ant-cascader-lg {}
+.ant-cascader-lg .ant-cascader-selector {}
+.ant-cascader-lg .ant-cascader-selection-item {}
+
+.ant-cascader-sm {}
+.ant-cascader-sm .ant-cascader-selector {}
+.ant-cascader-sm .ant-cascader-selection-item {}
+
+/* Cascader Variants */
+.ant-cascader-outlined {}
+.ant-cascader-borderless {}
+.ant-cascader-borderless .ant-cascader-selector {}
+.ant-cascader-filled {}
+
+/* ========================================
+   Cascader Dropdown/Popup
+   ======================================== */
+
+/* Dropdown Container */
+.ant-cascader-dropdown {}
+.ant-cascader-dropdown-hidden {}
+
+/* Dropdown Placement */
+.ant-cascader-dropdown-placement-bottomLeft {}
+.ant-cascader-dropdown-placement-bottomRight {}
+.ant-cascader-dropdown-placement-topLeft {}
+.ant-cascader-dropdown-placement-topRight {}
+
+/* Menus Container */
+.ant-cascader-menus {}
+
+/* Individual Menu */
+.ant-cascader-menu {}
+.ant-cascader-menu-empty {}
+
+/* Menu Column */
+.ant-cascader-menu-column {}
+
+/* ========================================
+   Cascader Menu Items
+   ======================================== */
+
+/* Menu Item */
+.ant-cascader-menu-item {}
+.ant-cascader-menu-item:hover {}
+.ant-cascader-menu-item:focus {}
+.ant-cascader-menu-item:active {}
+
+/* Menu Item States */
+.ant-cascader-menu-item-active {}
+.ant-cascader-menu-item-active:hover {}
+
+.ant-cascader-menu-item-selected {}
+.ant-cascader-menu-item-selected:hover {}
+
+.ant-cascader-menu-item-disabled {}
+.ant-cascader-menu-item-disabled:hover {}
+
+/* Menu Item with Children (Expandable) */
+.ant-cascader-menu-item-expand {}
+.ant-cascader-menu-item-expand:hover {}
+
+/* Expand Icon */
+.ant-cascader-menu-item-expand-icon {}
+.ant-cascader-menu-item-expand-icon .anticon {}
+
+/* Menu Item Content */
+.ant-cascader-menu-item-content {}
+
+/* Menu Item Keyword (Search Highlight) */
+.ant-cascader-menu-item-keyword {}
+
+/* Menu Item Checkbox (Multiple Mode) */
+.ant-cascader-menu-item-checkbox {}
+.ant-cascader-menu-item-checkbox .ant-checkbox {}
+
+/* Menu Item with Checkbox */
+.ant-cascader-menu-item .ant-cascader-menu-item-checkbox {}
+
+/* ========================================
+   Cascader Empty State
+   ======================================== */
+
+/* Empty Content */
+.ant-cascader-menu-empty {}
+.ant-cascader-menu-empty .ant-empty {}
+
+/* Not Found Content */
+.ant-cascader-not-found {}
+
+/* ========================================
+   Cascader Loading State
+   ======================================== */
+
+/* Loading Icon */
+.ant-cascader-menu-item-loading {}
+.ant-cascader-menu-item-loading .anticon {}
+
+/* Loading After Content */
+.ant-cascader-menu-item-loading-icon {}
+
+/* ========================================
+   Cascader Search
+   ======================================== */
+
+/* Search Input */
+.ant-cascader-input {}
+.ant-cascader-input:focus {}
+
+/* Search Results */
+.ant-cascader-menu-search {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-cascader-rtl {}
+.ant-cascader-rtl .ant-cascader-arrow {}
+.ant-cascader-rtl .ant-cascader-clear {}
+.ant-cascader-rtl .ant-cascader-selection-item {}
+.ant-cascader-rtl .ant-cascader-menu-item-expand-icon {}
+
+.ant-cascader-dropdown-rtl {}
+.ant-cascader-dropdown-rtl .ant-cascader-menus {}
+
+/* ========================================
+   Cascader in Form
+   ======================================== */
+
+/* Cascader in Form Item */
+.ant-form-item .ant-cascader {}
+
+/* Cascader with Validation */
+.ant-form-item-has-error .ant-cascader {}
+.ant-form-item-has-warning .ant-cascader {}
+.ant-form-item-has-success .ant-cascader {}
+
+/* ========================================
+   Cascader Interactive States
+   ======================================== */
+
+/* Focus Visible */
+.ant-cascader:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+.ant-cascader-menu-item:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: -2px;
+}
+
+/* Open State */
+.ant-cascader-open {}
+.ant-cascader-open .ant-cascader-arrow {}
+
+/* ========================================
+   Cascader Selection Item Details
+   ======================================== */
+
+/* Selection Item Content */
+.ant-cascader-selection-item-content {}
+
+/* Selection Item Remove Icon */
+.ant-cascader-selection-item-remove {}
+.ant-cascader-selection-item-remove .anticon {}
+
+/* Max Tag Placeholder */
+.ant-cascader-selection-overflow-item-rest {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-cascader {}
+  .ant-cascader-dropdown {}
+  .ant-cascader-menus {}
+  .ant-cascader-menu {}
+  .ant-cascader-menu-item {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-cascader {
+    width: 100%;
+  }
+  
+  .ant-cascader-dropdown {
+    max-width: 100vw;
+  }
+  
+  .ant-cascader-menus {
+    flex-wrap: wrap;
+  }
+  
+  .ant-cascader-menu {
+    min-width: 100%;
+  }
+  
+  .ant-cascader-menu-item {
+    padding: 8px 12px;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-cascader {}
+.dark .ant-cascader-selector {}
+.dark .ant-cascader-dropdown {}
+.dark .ant-cascader-menu {}
+.dark .ant-cascader-menu-item {}
+.dark .ant-cascader-menu-item:hover {}
+.dark .ant-cascader-menu-item-active {}
+.dark .ant-cascader-menu-item-selected {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-cascader-dropdown {
+    display: none;
+  }
+  
+  .ant-cascader-arrow,
+  .ant-cascader-clear {
+    display: none;
+  }
+  
+  .ant-cascader-selector {
+    border: 1px solid #d9d9d9;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-cascader,
+  .ant-cascader-dropdown,
+  .ant-cascader-menu-item,
+  .ant-cascader-arrow {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-cascader {
+    border-width: 2px;
+  }
+  
+  .ant-cascader-menu-item {
+    border: 1px solid transparent;
+  }
+  
+  .ant-cascader-menu-item:hover,
+  .ant-cascader-menu-item-active {
+    border-color: currentColor;
+  }
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Cascader with Icon */
+.ant-cascader-with-prefix-icon .ant-cascader-selector::before {
+  content: '';
+  display: inline-block;
+  margin-right: 8px;
+}
+
+/* Compact Cascader */
+.ant-cascader-compact .ant-cascader-selector {
+  padding: 2px 8px;
+}
+
+.ant-cascader-compact .ant-cascader-menu-item {
+  padding: 4px 8px;
+}
+
+/* Full Width Cascader */
+.ant-cascader-block {
+  width: 100%;
+  display: block;
+}
+
+/* Cascader with Shadow */
+.ant-cascader-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ant-cascader-shadow:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Cascader Dropdown with Shadow */
+.ant-cascader-dropdown-shadow {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Cascader Menu Item with Icon */
+.ant-cascader-menu-item-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ant-cascader-menu-item-with-icon .anticon {
+  font-size: 14px;
+}
+
+/* Cascader with Badge */
+.ant-cascader-menu-item-badge {
+  position: relative;
+}
+
+.ant-cascader-menu-item-badge .ant-badge {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Scrollable Menu */
+.ant-cascader-menu-scroll {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Menu Item Hover Animation */
+.ant-cascader-menu-item-animated {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ant-cascader-menu-item-animated:hover {
+  transform: translateX(4px);
+  padding-left: 16px;
+}
+
+/* Colorful Status Borders */
+.ant-cascader-status-success {
+  border-color: #52c41a;
+}
+
+.ant-cascader-status-success:hover,
+.ant-cascader-status-success.ant-cascader-focused {
+  border-color: #73d13d;
+  box-shadow: 0 0 0 2px rgba(82, 196, 26, 0.2);
+}
+
+.ant-cascader-status-info {
+  border-color: #1890ff;
+}
+
+.ant-cascader-status-info:hover,
+.ant-cascader-status-info.ant-cascader-focused {
+  border-color: #40a9ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}

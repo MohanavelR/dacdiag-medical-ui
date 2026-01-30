@@ -1,0 +1,578 @@
+/* ========================================
+   Custom DatePicker Override Styles
+   ======================================== */
+
+.ui-datepicker {}
+.ui-datepicker-dropdown {}
+.ui-datepicker-large {}
+.ui-datepicker-middle {}
+.ui-datepicker-small {}
+.ui-datepicker-error {}
+.ui-datepicker-warning {}
+.ui-datepicker-disabled {}
+.ui-rangepicker {}
+.ui-rangepicker-dropdown {}
+.ui-rangepicker-large {}
+.ui-rangepicker-middle {}
+.ui-rangepicker-small {}
+.ui-rangepicker-error {}
+.ui-rangepicker-warning {}
+.ui-rangepicker-disabled {}
+
+/* ========================================
+   Ant Design DatePicker Component Overrides
+   All available Ant Design Picker classes
+   ======================================== */
+
+/* Base Picker */
+.ant-picker {}
+.ant-picker:hover {}
+.ant-picker:focus {}
+.ant-picker:active {}
+
+/* Picker States */
+.ant-picker-focused {}
+.ant-picker-disabled {}
+.ant-picker-disabled:hover {}
+
+/* Picker Input */
+.ant-picker-input {}
+.ant-picker-input > input {}
+.ant-picker-input > input:hover {}
+.ant-picker-input > input:focus {}
+.ant-picker-input > input::placeholder {}
+
+/* Picker Icons */
+.ant-picker-suffix {}
+.ant-picker-suffix .anticon {}
+.ant-picker-clear {}
+.ant-picker-clear:hover {}
+.ant-picker-clear .anticon {}
+
+/* Picker Active Bar */
+.ant-picker-active-bar {}
+
+/* Picker Separator (RangePicker) */
+.ant-picker-separator {}
+.ant-picker-separator .anticon {}
+
+/* Picker Sizes */
+.ant-picker-lg {}
+.ant-picker-lg .ant-picker-input {}
+.ant-picker-lg .ant-picker-input > input {}
+
+.ant-picker-sm {}
+.ant-picker-sm .ant-picker-input {}
+.ant-picker-sm .ant-picker-input > input {}
+
+/* Picker Status */
+.ant-picker-status-error {}
+.ant-picker-status-error:hover {}
+.ant-picker-status-error.ant-picker-focused {}
+
+.ant-picker-status-warning {}
+.ant-picker-status-warning:hover {}
+.ant-picker-status-warning.ant-picker-focused {}
+
+/* Picker Variants */
+.ant-picker-outlined {}
+.ant-picker-borderless {}
+.ant-picker-borderless .ant-picker-input {}
+.ant-picker-filled {}
+
+/* ========================================
+   DatePicker Dropdown/Panel
+   ======================================== */
+
+/* Dropdown Container */
+.ant-picker-dropdown {}
+.ant-picker-dropdown-hidden {}
+
+/* Dropdown Placement */
+.ant-picker-dropdown-placement-bottomLeft {}
+.ant-picker-dropdown-placement-bottomRight {}
+.ant-picker-dropdown-placement-topLeft {}
+.ant-picker-dropdown-placement-topRight {}
+
+/* Dropdown Range */
+.ant-picker-dropdown-range {}
+
+/* Panel Container */
+.ant-picker-panel-container {}
+
+/* Panel */
+.ant-picker-panel {}
+.ant-picker-panel-focused {}
+
+/* Multiple Panels (Range) */
+.ant-picker-panels {}
+.ant-picker-panel-left {}
+.ant-picker-panel-right {}
+
+/* ========================================
+   DatePicker Header
+   ======================================== */
+
+/* Header */
+.ant-picker-header {}
+
+/* Header View */
+.ant-picker-header-view {}
+.ant-picker-header-view button {}
+.ant-picker-header-view button:hover {}
+.ant-picker-header-view button:focus {}
+.ant-picker-header-view button:active {}
+
+/* Navigation Icons */
+.ant-picker-prev-icon {}
+.ant-picker-prev-icon::before {}
+.ant-picker-next-icon {}
+.ant-picker-next-icon::before {}
+.ant-picker-super-prev-icon {}
+.ant-picker-super-prev-icon::before {}
+.ant-picker-super-next-icon {}
+.ant-picker-super-next-icon::before {}
+
+/* Year/Month Select */
+.ant-picker-year-btn {}
+.ant-picker-year-btn:hover {}
+.ant-picker-month-btn {}
+.ant-picker-month-btn:hover {}
+.ant-picker-decade-btn {}
+.ant-picker-decade-btn:hover {}
+
+/* ========================================
+   DatePicker Content/Body
+   ======================================== */
+
+/* Content Container */
+.ant-picker-content {}
+.ant-picker-content table {}
+.ant-picker-content thead {}
+.ant-picker-content tbody {}
+.ant-picker-content th {}
+.ant-picker-content td {}
+
+/* Week Number Column */
+.ant-picker-week-panel-row {}
+.ant-picker-week-panel-row-selected {}
+.ant-picker-week-panel-row:hover {}
+
+/* ========================================
+   DatePicker Cells
+   ======================================== */
+
+/* Cell */
+.ant-picker-cell {}
+.ant-picker-cell:hover {}
+.ant-picker-cell:focus {}
+
+/* Cell Inner Content */
+.ant-picker-cell-inner {}
+
+/* Cell States */
+.ant-picker-cell-in-view {}
+.ant-picker-cell-in-view .ant-picker-cell-inner {}
+
+/* Selected Cell */
+.ant-picker-cell-selected {}
+.ant-picker-cell-selected:hover {}
+.ant-picker-cell-selected .ant-picker-cell-inner {}
+
+/* Today Cell */
+.ant-picker-cell-today {}
+.ant-picker-cell-today:hover {}
+.ant-picker-cell-today .ant-picker-cell-inner {}
+.ant-picker-cell-today .ant-picker-cell-inner::before {}
+
+/* Disabled Cell */
+.ant-picker-cell-disabled {}
+.ant-picker-cell-disabled:hover {}
+.ant-picker-cell-disabled .ant-picker-cell-inner {}
+
+/* Range Cells */
+.ant-picker-cell-range-start {}
+.ant-picker-cell-range-start:hover {}
+.ant-picker-cell-range-start .ant-picker-cell-inner {}
+
+.ant-picker-cell-range-end {}
+.ant-picker-cell-range-end:hover {}
+.ant-picker-cell-range-end .ant-picker-cell-inner {}
+
+.ant-picker-cell-in-range {}
+.ant-picker-cell-in-range:hover {}
+.ant-picker-cell-in-range .ant-picker-cell-inner {}
+
+/* Range Hover */
+.ant-picker-cell-range-hover {}
+.ant-picker-cell-range-hover:hover {}
+.ant-picker-cell-range-hover-start {}
+.ant-picker-cell-range-hover-end {}
+
+/* Range Edge */
+.ant-picker-cell-range-start-single {}
+.ant-picker-cell-range-end-single {}
+
+/* Range Hover Edge */
+.ant-picker-cell-range-hover-edge-start {}
+.ant-picker-cell-range-hover-edge-end {}
+.ant-picker-cell-range-hover-edge-start .ant-picker-cell-inner {}
+.ant-picker-cell-range-hover-edge-end .ant-picker-cell-inner {}
+
+/* ========================================
+   DatePicker Footer
+   ======================================== */
+
+/* Footer */
+.ant-picker-footer {}
+.ant-picker-footer-extra {}
+
+/* Footer Buttons */
+.ant-picker-today-btn {}
+.ant-picker-today-btn:hover {}
+.ant-picker-now-btn {}
+.ant-picker-now-btn:hover {}
+
+/* Ranges (Preset buttons) */
+.ant-picker-ranges {}
+.ant-picker-ranges .ant-btn {}
+.ant-picker-ok {}
+.ant-picker-ok button {}
+
+/* ========================================
+   Range Picker Specific
+   ======================================== */
+
+/* Range Picker Container */
+.ant-picker-range {}
+.ant-picker-range:hover {}
+.ant-picker-range.ant-picker-focused {}
+
+/* Range Separator */
+.ant-picker-range-separator {}
+.ant-picker-range-separator .anticon {}
+
+/* Range Arrow (connecting line) */
+.ant-picker-range-arrow {}
+.ant-picker-range-arrow::before {}
+.ant-picker-range-arrow::after {}
+
+/* Range Inputs */
+.ant-picker-range .ant-picker-input {}
+.ant-picker-range .ant-picker-input:first-child {}
+.ant-picker-range .ant-picker-input:last-child {}
+
+/* Range Active Input */
+.ant-picker-range .ant-picker-active-bar {}
+
+/* ========================================
+   Time Picker Panel
+   ======================================== */
+
+/* Time Panel */
+.ant-picker-time-panel {}
+.ant-picker-time-panel-column {}
+.ant-picker-time-panel-column > li {}
+.ant-picker-time-panel-column > li:hover {}
+.ant-picker-time-panel-column-active {}
+
+/* Time Panel Cell */
+.ant-picker-time-panel-cell {}
+.ant-picker-time-panel-cell:hover {}
+.ant-picker-time-panel-cell-inner {}
+.ant-picker-time-panel-cell-selected {}
+.ant-picker-time-panel-cell-selected .ant-picker-time-panel-cell-inner {}
+.ant-picker-time-panel-cell-disabled {}
+
+/* ========================================
+   DateTime Panel
+   ======================================== */
+
+/* DateTime Panel (Date + Time) */
+.ant-picker-datetime-panel {}
+.ant-picker-datetime-panel .ant-picker-date-panel {}
+.ant-picker-datetime-panel .ant-picker-time-panel {}
+
+/* ========================================
+   Year/Month/Quarter Picker
+   ======================================== */
+
+/* Year Panel */
+.ant-picker-year-panel {}
+.ant-picker-year-panel .ant-picker-content {}
+.ant-picker-year-panel .ant-picker-cell {}
+
+/* Month Panel */
+.ant-picker-month-panel {}
+.ant-picker-month-panel .ant-picker-content {}
+.ant-picker-month-panel .ant-picker-cell {}
+
+/* Quarter Panel */
+.ant-picker-quarter-panel {}
+.ant-picker-quarter-panel .ant-picker-content {}
+.ant-picker-quarter-panel .ant-picker-cell {}
+
+/* Decade Panel */
+.ant-picker-decade-panel {}
+.ant-picker-decade-panel .ant-picker-content {}
+.ant-picker-decade-panel .ant-picker-cell {}
+
+/* Week Panel */
+.ant-picker-week-panel {}
+.ant-picker-week-panel .ant-picker-content {}
+
+/* ========================================
+   RTL (Right-to-Left) Support
+   ======================================== */
+
+.ant-picker-rtl {}
+.ant-picker-rtl .ant-picker-suffix {}
+.ant-picker-rtl .ant-picker-clear {}
+.ant-picker-rtl .ant-picker-separator {}
+.ant-picker-dropdown-rtl {}
+.ant-picker-panel-rtl {}
+.ant-picker-range-rtl {}
+
+/* ========================================
+   Focus Visible (Keyboard Navigation)
+   ======================================== */
+
+.ant-picker:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+.ant-picker-cell:focus-visible .ant-picker-cell-inner {
+  outline: 2px solid #1890ff;
+  outline-offset: -2px;
+}
+
+.ant-picker-header-view button:focus-visible {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+/* ========================================
+   DatePicker in Form
+   ======================================== */
+
+/* DatePicker in Form Item */
+.ant-form-item .ant-picker {}
+
+/* DatePicker with Validation */
+.ant-form-item-has-error .ant-picker {}
+.ant-form-item-has-warning .ant-picker {}
+.ant-form-item-has-success .ant-picker {}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+/* Tablet and Below */
+@media (max-width: 768px) {
+  .ant-picker {}
+  .ant-picker-dropdown {}
+  .ant-picker-panel-container {}
+  .ant-picker-panels {}
+  .ant-picker-range {}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ant-picker {
+    width: 100%;
+  }
+  
+  .ant-picker-dropdown {
+    width: 100vw !important;
+    left: 0 !important;
+  }
+  
+  .ant-picker-panel-container {
+    max-width: 100vw;
+  }
+  
+  .ant-picker-panels {
+    flex-direction: column;
+  }
+  
+  .ant-picker-range {
+    width: 100%;
+  }
+  
+  .ant-picker-range .ant-picker-input {
+    width: auto;
+    flex: 1;
+  }
+  
+  /* Stack range panels vertically */
+  .ant-picker-dropdown-range .ant-picker-panels {
+    flex-direction: column;
+  }
+}
+
+/* ========================================
+   Dark Theme Support
+   ======================================== */
+
+.dark .ant-picker {}
+.dark .ant-picker-input > input {}
+.dark .ant-picker-dropdown {}
+.dark .ant-picker-panel {}
+.dark .ant-picker-cell {}
+.dark .ant-picker-cell:hover {}
+.dark .ant-picker-cell-selected {}
+.dark .ant-picker-cell-today {}
+.dark .ant-picker-cell-in-range {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-picker-dropdown {
+    display: none;
+  }
+  
+  .ant-picker-suffix,
+  .ant-picker-clear {
+    display: none;
+  }
+  
+  .ant-picker {
+    border: 1px solid #d9d9d9;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .ant-picker,
+  .ant-picker-dropdown,
+  .ant-picker-cell,
+  .ant-picker-panel,
+  .ant-picker-active-bar {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .ant-picker {
+    border-width: 2px;
+  }
+  
+  .ant-picker-cell-selected .ant-picker-cell-inner {
+    border: 2px solid currentColor;
+  }
+  
+  .ant-picker-cell-today .ant-picker-cell-inner::before {
+    border-width: 2px;
+  }
+}
+
+/* ========================================
+   Custom Utility Classes
+   ======================================== */
+
+/* Picker with Shadow */
+.ant-picker-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ant-picker-shadow:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Full Width Picker */
+.ant-picker-block {
+  width: 100%;
+  display: block;
+}
+
+/* Compact Picker */
+.ant-picker-compact .ant-picker-input {
+  padding: 2px 8px;
+}
+
+/* Picker with Custom Icon */
+.ant-picker-custom-icon .ant-picker-suffix {
+  color: #1890ff;
+}
+
+/* Highlighted Today */
+.ant-picker-cell-today-highlight .ant-picker-cell-inner {
+  background-color: #e6f7ff;
+  border-radius: 4px;
+}
+
+/* Colorful Status */
+.ant-picker-status-success {
+  border-color: #52c41a;
+}
+
+.ant-picker-status-success:hover,
+.ant-picker-status-success.ant-picker-focused {
+  border-color: #73d13d;
+  box-shadow: 0 0 0 2px rgba(82, 196, 26, 0.2);
+}
+
+.ant-picker-status-info {
+  border-color: #1890ff;
+}
+
+.ant-picker-status-info:hover,
+.ant-picker-status-info.ant-picker-focused {
+  border-color: #40a9ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* Animated Cell Selection */
+.ant-picker-cell-animated .ant-picker-cell-inner {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ant-picker-cell-animated:hover .ant-picker-cell-inner {
+  transform: scale(1.1);
+}
+
+/* Range Picker with Gradient */
+.ant-picker-range-gradient.ant-picker-cell-in-range {
+  background: linear-gradient(90deg, rgba(24, 144, 255, 0.1) 0%, rgba(24, 144, 255, 0.2) 100%);
+}
+
+/* Dropdown with Shadow */
+.ant-picker-dropdown-shadow {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Cell with Badge */
+.ant-picker-cell-badge {
+  position: relative;
+}
+
+.ant-picker-cell-badge .ant-picker-cell-inner::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  background-color: #ff4d4f;
+  border-radius: 50%;
+}
+
+/* Weekend Cells (custom) */
+.ant-picker-cell-weekend .ant-picker-cell-inner {
+  color: #ff4d4f;
+}
+
+/* Panel with Border */
+.ant-picker-panel-bordered {
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+}

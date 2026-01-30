@@ -1,0 +1,33 @@
+/* Slider Override Styles */
+.ui-slider {}
+.ui-slider-vertical {}
+.ui-slider-disabled {}
+
+/* Ant Design Slider Overrides */
+.ant-slider {}
+.ant-slider:hover {}
+.ant-slider-rail {}
+.ant-slider-track {}
+.ant-slider-step {}
+.ant-slider-handle {}
+.ant-slider-handle:hover {}
+.ant-slider-handle:focus {}
+.ant-slider-handle::after {}
+.ant-slider-handle-dragging {}
+.ant-slider-mark {}
+.ant-slider-mark-text {}
+.ant-slider-mark-text-active {}
+.ant-slider-dot {}
+.ant-slider-dot-active {}
+.ant-slider-disabled {}
+.ant-slider-disabled .ant-slider-rail {}
+.ant-slider-disabled .ant-slider-track {}
+.ant-slider-disabled .ant-slider-handle {}
+.ant-slider-disabled .ant-slider-dot {}
+.ant-slider-vertical {}
+.ant-slider-vertical .ant-slider-rail {}
+.ant-slider-vertical .ant-slider-track {}
+.ant-slider-vertical .ant-slider-handle {}
+.ant-slider-vertical .ant-slider-mark {}
+.ant-slider-vertical .ant-slider-dot {}
+.ant-slider-with-marks {}

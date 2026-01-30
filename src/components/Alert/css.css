@@ -1,0 +1,195 @@
+/* ========================================
+   Custom Alert Override Styles
+   ======================================== */
+
+.ui-alert {}
+.ui-alert-success {}
+.ui-alert-info {}
+.ui-alert-warning {}
+.ui-alert-error {}
+.ui-alert-banner {}
+
+/* ========================================
+   Ant Design Alert Component Overrides
+   All available Ant Design Alert classes
+   ======================================== */
+
+/* Base Alert Container */
+.ant-alert {}
+
+/* Alert Types */
+.ant-alert-success {}
+.ant-alert-info {}
+.ant-alert-warning {}
+.ant-alert-error {}
+
+/* Alert with Description */
+.ant-alert-with-description {}
+
+/* No Icon Alert */
+.ant-alert-no-icon {}
+
+/* Alert with Icon */
+.ant-alert-with-icon {}
+
+/* Icon Container */
+.ant-alert-icon {}
+
+/* Message Content */
+.ant-alert-message {}
+
+/* Description Content */
+.ant-alert-description {}
+
+/* Content Wrapper (wraps message and description) */
+.ant-alert-content {}
+
+/* Close Icon */
+.ant-alert-close-icon {}
+.ant-alert-close-icon:hover {}
+.ant-alert-close-icon:focus {}
+.ant-alert-close-icon:active {}
+
+/* Close Text (when using closeText prop) */
+.ant-alert-close-text {}
+
+/* Action Area */
+.ant-alert-action {}
+
+/* Banner Style */
+.ant-alert-banner {}
+
+/* Closable Alert */
+.ant-alert-closable {}
+
+/* Alert Motion Classes (for animations) */
+.ant-alert-motion-leave {}
+.ant-alert-motion-leave-active {}
+
+/* RTL (Right-to-Left) Support */
+.ant-alert-rtl {}
+.ant-alert-rtl.ant-alert-with-description {}
+.ant-alert-rtl .ant-alert-icon {}
+.ant-alert-rtl .ant-alert-close-icon {}
+.ant-alert-rtl .ant-alert-action {}
+
+/* ========================================
+   Specific Type Combinations
+   ======================================== */
+
+/* Success with Description */
+.ant-alert-success.ant-alert-with-description {}
+
+/* Info with Description */
+.ant-alert-info.ant-alert-with-description {}
+
+/* Warning with Description */
+.ant-alert-warning.ant-alert-with-description {}
+
+/* Error with Description */
+.ant-alert-error.ant-alert-with-description {}
+
+/* Banner Variants */
+.ant-alert-banner.ant-alert-success {}
+.ant-alert-banner.ant-alert-info {}
+.ant-alert-banner.ant-alert-warning {}
+.ant-alert-banner.ant-alert-error {}
+
+/* ========================================
+   Icon Specific Overrides
+   ======================================== */
+
+/* Success Icon */
+.ant-alert-success .ant-alert-icon {}
+
+/* Info Icon */
+.ant-alert-info .ant-alert-icon {}
+
+/* Warning Icon */
+.ant-alert-warning .ant-alert-icon {}
+
+/* Error Icon */
+.ant-alert-error .ant-alert-icon {}
+
+/* ========================================
+   Message and Description Combinations
+   ======================================== */
+
+/* Message in Alert with Description */
+.ant-alert-with-description .ant-alert-message {}
+
+/* Description in Alert with Description */
+.ant-alert-with-description .ant-alert-description {}
+
+/* Message in Alert with Icon */
+.ant-alert-with-icon .ant-alert-message {}
+
+/* ========================================
+   Responsive and State Overrides
+   ======================================== */
+
+/* Mobile/Tablet Breakpoint */
+@media (max-width: 768px) {
+  .ant-alert {}
+  .ant-alert-message {}
+  .ant-alert-description {}
+  .ant-alert-icon {}
+  .ant-alert-close-icon {}
+}
+
+/* Small Mobile Breakpoint */
+@media (max-width: 480px) {
+  .ant-alert {}
+  .ant-alert-with-description {}
+}
+
+/* Dark Theme Override (if using ConfigProvider dark theme) */
+.dark .ant-alert {}
+.dark .ant-alert-success {}
+.dark .ant-alert-info {}
+.dark .ant-alert-warning {}
+.dark .ant-alert-error {}
+
+/* Disabled State (custom addition) */
+.ant-alert-disabled {}
+
+/* Loading State (custom addition) */
+.ant-alert-loading {}
+
+/* ========================================
+   Print Styles
+   ======================================== */
+
+@media print {
+  .ant-alert {}
+  .ant-alert-close-icon {
+    display: none;
+  }
+}
+
+/* ========================================
+   Accessibility Enhancements
+   ======================================== */
+
+/* Focus visible for keyboard navigation */
+.ant-alert-close-icon:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .ant-alert,
+  .ant-alert-motion-leave,
+  .ant-alert-motion-leave-active {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .ant-alert {
+    border: 2px solid currentColor;
+  }
+}

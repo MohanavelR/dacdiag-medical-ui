@@ -1,0 +1,25 @@
+/* Avatar Override Styles */
+.ui-avatar {}
+.ui-avatar-large {}
+.ui-avatar-default {}
+.ui-avatar-small {}
+.ui-avatar-circle {}
+.ui-avatar-square {}
+.ui-avatar-group {}
+
+/* Ant Design Avatar Overrides */
+.ant-avatar {}
+.ant-avatar-image {}
+.ant-avatar > img {}
+.ant-avatar-string {}
+.ant-avatar-icon {}
+.ant-avatar-lg {}
+.ant-avatar-sm {}
+.ant-avatar-circle {}
+.ant-avatar-square {}
+
+/* Avatar Group */
+.ant-avatar-group {}
+.ant-avatar-group .ant-avatar {}
+.ant-avatar-group .ant-avatar:not(:first-child) {}
+.ant-avatar-group-popover {}

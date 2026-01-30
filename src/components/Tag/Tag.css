@@ -1,0 +1,42 @@
+/* Tag Override Styles */
+.ui-tag {}
+.ui-tag-success {}
+.ui-tag-processing {}
+.ui-tag-error {}
+.ui-tag-warning {}
+.ui-tag-default {}
+.ui-tag-borderless {}
+.ui-tag-checkable {}
+.ui-tag-checkable-checked {}
+
+/* Ant Design Tag Overrides */
+.ant-tag {}
+.ant-tag:hover {}
+.ant-tag-close-icon {}
+.ant-tag-close-icon:hover {}
+.ant-tag-has-color {}
+.ant-tag-hidden {}
+.ant-tag-processing {}
+.ant-tag-success {}
+.ant-tag-error {}
+.ant-tag-warning {}
+.ant-tag-blue {}
+.ant-tag-cyan {}
+.ant-tag-geekblue {}
+.ant-tag-gold {}
+.ant-tag-green {}
+.ant-tag-lime {}
+.ant-tag-magenta {}
+.ant-tag-orange {}
+.ant-tag-pink {}
+.ant-tag-purple {}
+.ant-tag-red {}
+.ant-tag-volcano {}
+.ant-tag-yellow {}
+.ant-tag-borderless {}
+
+/* Checkable Tag */
+.ant-tag-checkable {}
+.ant-tag-checkable:hover {}
+.ant-tag-checkable-checked {}
+.ant-tag-checkable:not(.ant-tag-checkable-checked):hover {}

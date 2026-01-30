@@ -1,0 +1,53 @@
+/* Input Override Styles */
+.ui-input {}
+.ui-input-large {}
+.ui-input-middle {}
+.ui-input-small {}
+.ui-input-error {}
+.ui-input-warning {}
+.ui-input-disabled {}
+.ui-textarea {}
+.ui-textarea-disabled {}
+.ui-input-password {}
+.ui-input-password-disabled {}
+.ui-input-search {}
+.ui-input-search-disabled {}
+
+/* Ant Design Input Overrides */
+.ant-input {}
+.ant-input:hover {}
+.ant-input:focus {}
+.ant-input:focus-within {}
+.ant-input-disabled {}
+.ant-input-disabled:hover {}
+.ant-input[disabled] {}
+.ant-input-lg {}
+.ant-input-sm {}
+.ant-input-prefix {}
+.ant-input-suffix {}
+.ant-input-clear-icon {}
+.ant-input-clear-icon:hover {}
+.ant-input-affix-wrapper {}
+.ant-input-affix-wrapper:hover {}
+.ant-input-affix-wrapper:focus {}
+.ant-input-affix-wrapper-focused {}
+.ant-input-affix-wrapper-disabled {}
+.ant-input-group {}
+.ant-input-group-addon {}
+.ant-input-group-wrapper {}
+.ant-input-status-error {}
+.ant-input-status-warning {}
+
+/* TextArea */
+.ant-input-textarea {}
+.ant-input-textarea-show-count {}
+.ant-input-textarea-show-count::after {}
+
+/* Password */
+.ant-input-password {}
+.ant-input-password-icon {}
+
+/* Search */
+.ant-input-search {}
+.ant-input-search-button {}
+.ant-input-search-enter-button {}

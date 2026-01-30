@@ -1,0 +1,25 @@
+/* Switch Override Styles */
+.ui-switch {}
+.ui-switch-default {}
+.ui-switch-small {}
+.ui-switch-disabled {}
+.ui-switch-loading {}
+
+/* Ant Design Switch Overrides */
+.ant-switch {}
+.ant-switch:hover {}
+.ant-switch:focus {}
+.ant-switch-checked {}
+.ant-switch-checked:hover {}
+.ant-switch-disabled {}
+.ant-switch-disabled:hover {}
+.ant-switch-loading {}
+.ant-switch-loading-icon {}
+.ant-switch-handle {}
+.ant-switch-handle::before {}
+.ant-switch-checked .ant-switch-handle {}
+.ant-switch-inner {}
+.ant-switch-inner-checked {}
+.ant-switch-inner-unchecked {}
+.ant-switch-small {}
+.ant-switch-small .ant-switch-handle {}

@@ -1,0 +1,30 @@
+/* Modal Override Styles */
+.ui-modal {}
+.ui-modal-header {}
+.ui-modal-body {}
+.ui-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Ant Design Modal Overrides */
+.ant-modal {}
+.ant-modal-mask {}
+.ant-modal-wrap {}
+.ant-modal-content {}
+.ant-modal-header {}
+.ant-modal-title {}
+.ant-modal-close {}
+.ant-modal-close-x {}
+.ant-modal-close:hover {}
+.ant-modal-body {}
+.ant-modal-footer {}
+.ant-modal-footer .ant-btn {}
+.ant-modal-footer .ant-btn + .ant-btn {}
+.ant-modal-centered {}
+.ant-modal-confirm {}
+.ant-modal-confirm-body {}
+.ant-modal-confirm-title {}
+.ant-modal-confirm-content {}
+.ant-modal-confirm-btns {}
